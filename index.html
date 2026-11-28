@@ -17,6 +17,7 @@
 <link rel="stylesheet" href="https://cdn.knightlab.com/libs/storymapjs/latest/css/storymap.css">
 <link rel="stylesheet" href="theme.css">
 <script src="https://cdn.knightlab.com/libs/storymapjs/latest/js/storymap-min.js"></script>
+<script src="icons.js"></script>
 </head>
 <body>
 <div id="storymap-embed" role="main" aria-label="Interactive map tour of Knoxville's hidden gems"></div>
@@ -24,7 +25,7 @@
 <script>
   var storymap;
 
-  // Number each map pin to match its stop, hide the credits-slide pin,
+  // Give each map pin its stop's icon (see icons.js), hide the credits-slide pin,
   // and show each slide's "Stop N of 10" label above its headline.
   function numberMarkers(slides) {
     document.querySelectorAll('.vco-slide').forEach(function (el, i) {
@@ -38,7 +39,10 @@
       var i = index[el.getAttribute('title')];
       if (i === undefined) return;
       if (i === slides.length - 1) { el.classList.add('marker-hidden'); return; }
-      if (el.textContent !== String(i)) el.textContent = i;
+      if (el.getAttribute('data-stop') !== String(i)) {
+        el.setAttribute('data-stop', i);
+        el.innerHTML = window.stopIconSvg(i);
+      }
     });
   }
 

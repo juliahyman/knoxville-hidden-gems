@@ -2,7 +2,7 @@
 // Drawn on a 24x24 grid; stroke color comes from the pin's CSS `color`.
 window.STOP_ICONS = {
   // 1. Historic Cherokee Caverns: cave mouth in a hillside
-  1: '<path d="M2 21C2 11.5 6.5 5 12 5s10 6.5 10 16"/><path d="M8 21v-3.5a4 4 0 0 1 8 0V21"/><path d="M2 21h20"/>',
+  1: '<path d="M2 21C2 11.5 6.5 5 12 5s10 6.5 10 16"/><path d="M8 21v-3.5a4 4 0 0 1 8 0V21"/><path d="M2 21h20"/><path d="M9.5 7.5v2M12 7v3M14.5 7.5v2"/>',
   // 2. Liza Moz' Paint Your Own Pottery: vase
   2: '<path d="M9 3h6"/><path d="M10 3v3C7 7.5 5 10.5 5 14c0 4 3 7 7 7s7-3 7-7c0-3.5-2-6.5-5-8V3"/><path d="M5.5 13h13"/>',
   // 3. Ice Chalet: ice skate
@@ -10,7 +10,7 @@ window.STOP_ICONS = {
   // 4. World's Largest Rubik's Cube: isometric cube with a grid
   4: '<path d="M12 2l9 5v10l-9 5-9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/><path d="M7.5 4.5l9 5M16.5 4.5l-9 5M7.5 9.5v10M3 12l9 5M16.5 9.5v10M12 17l9-5"/>',
   // 5. The Phoenix Pharmacy & Fountain: ice-cream cone
-  5: '<path d="M7.5 11a4.5 4.5 0 0 1 9 0"/><path d="M6.5 11h11"/><path d="M8 11l4 10 4-10"/><path d="M9.5 15h5"/>',
+  5: '<path d="M6.5 10a5.5 5.5 0 0 1 11 0"/><path d="M5.5 10h13"/><path d="M7 10l5 11.5 5-11.5"/><path d="M9 14.5h6"/>',
   // 6. Sharp's Ridge: binoculars (birding)
   6: '<circle cx="6.5" cy="16" r="3.5"/><circle cx="17.5" cy="16" r="3.5"/><path d="M3.5 14L5.5 6H9l1 8M20.5 14L18.5 6H15l-1 8"/><path d="M10 15h4"/>',
   // 7. Knoxville Botanical Garden & Arboretum: leaf
@@ -26,6 +26,6 @@ window.STOP_ICONS = {
 window.stopIconSvg = function (i) {
   var paths = window.STOP_ICONS[i];
   if (!paths) return '';
-  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" ' +
+  return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" ' +
     'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + paths + '</svg>';
 };

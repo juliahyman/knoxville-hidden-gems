@@ -165,13 +165,16 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
 }
 #storymap-embed .vco-menubar-button:hover { background: var(--ink) !important; color: #fff !important; border-color: var(--ink) !important; }
 
-/* ---------- Numbered map pins ---------- */
+/* ---------- Map pins with stop icons ---------- */
 #storymap-embed .vco-mapmarker-icon,
 #storymap-embed .vco-mapmarker-active.vco-mapmarker-icon {
-  width: 26px !important;
-  height: 26px !important;
-  margin-left: -13px !important;
-  margin-top: -13px !important;
+  width: 30px !important;
+  height: 30px !important;
+  margin-left: -15px !important;
+  margin-top: -15px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
   border-radius: 50% !important;
   background: var(--ink) !important;
   background-image: none !important;
@@ -186,14 +189,16 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
 #storymap-embed .vco-mapmarker-icon:before,
 #storymap-embed .vco-mapmarker-icon:after { display: none !important; }
 #storymap-embed .vco-mapmarker-active.vco-mapmarker-icon {
-  width: 34px !important;
-  height: 34px !important;
-  margin-left: -17px !important;
-  margin-top: -17px !important;
+  width: 40px !important;
+  height: 40px !important;
+  margin-left: -20px !important;
+  margin-top: -20px !important;
   background: var(--accent) !important;
-  font: 600 14px/30px var(--sans) !important;
   z-index: 1000 !important;
 }
+#storymap-embed .vco-mapmarker-icon svg { width: 17px; height: 17px; display: block; pointer-events: none; }
+#storymap-embed .vco-mapmarker-active.vco-mapmarker-icon svg { width: 22px; height: 22px; }
+#storymap-embed .vco-mapmarker-icon:hover { background: var(--accent) !important; }
 #storymap-embed .marker-hidden { display: none !important; }
 
 /* ---------- Map chrome ---------- */
