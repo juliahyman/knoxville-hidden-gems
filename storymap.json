@@ -1,0 +1,166 @@
+{
+  "storymap": {
+    "language": "en",
+    "map_type": "osm:standard",
+    "map_as_image": false,
+    "call_to_action": true,
+    "call_to_action_text": "Start the tour",
+    "line_color": "#FF8200",
+    "line_weight": 4,
+    "slides": [
+      {
+        "type": "overview",
+        "date": "",
+        "text": {
+          "headline": "Knoxville's Hidden Gems",
+          "text": "<p>Skip the usual stops. These 10 places, from a cave west of town to a flower field out in New Market, are the ones locals tell their friends about.</p><p>The tour runs roughly <strong>west to east</strong>, so you can follow the orange line as a day-trip route. Click <em>Start the tour</em> or use the arrows to move between stops.</p>"
+        },
+        "location": { "line": true },
+        "media": {
+          "url": "images/knoxville-skyline.jpg",
+          "caption": "Downtown Knoxville seen from the Tennessee River.",
+          "credit": "Photo: AppalachianCentrist / Wikimedia Commons, CC BY-SA 4.0"
+        }
+      },
+      {
+        "date": "",
+        "text": {
+          "headline": "Historic Cherokee Caverns",
+          "text": "<p>A farmer named Robert Crudgington found this cave in 1854 after he noticed fog seeping out between the rocks on his land. Over the next century it went by Caveman's Palace, Caverns of the Ridge and several other names before it settled on Cherokee Caverns.</p><p><strong>Good to know:</strong> the cave mostly opens for special events, such as underground movie nights and a holiday lights tour, so check the schedule before you drive out.</p><p>8524 Oak Ridge Hwy · <a href=\"https://www.historiccherokeecaverns.com/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
+        },
+        "location": { "lat": 35.97982, "lon": -84.164833, "zoom": 13, "line": true },
+        "media": {
+          "url": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/knoxville/12227693_966026980131059_2508277953742764928_n0-8d77685b5056a34_8d776967-5056-a348-3a82da6dd8197fa3.jpg",
+          "caption": "Inside Historic Cherokee Caverns.",
+          "credit": "Photo: Historic Cherokee Caverns via Visit Knoxville"
+        }
+      },
+      {
+        "date": "",
+        "text": {
+          "headline": "Liza Moz' Paint Your Own Pottery",
+          "text": "<p>Pick a blank mug, plate or figurine off the shelf, paint it however you like, and the studio glazes and kiln-fires it for you. It's an easy rainy-day plan, a cheap date, or a way to make a gift.</p><p><strong>Good to know:</strong> your piece goes into the kiln after you leave, so plan on a return trip to pick it up.</p><p>1645 Downtown West Blvd · <a href=\"https://lizamozpottery.com/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
+        },
+        "location": { "lat": 35.922495, "lon": -84.052537, "zoom": 15, "line": true },
+        "media": {
+          "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLftxkoSXX6PL9mu2CNKp7pu3AHmugrinqX0py9Kr4nGWzyqZsxoR5P_dqRBGOcx1vjelsAyF1bhLWB6uJRhXN7uTUkia6iN7HL_RRCt-dXL0BavGH8NdFEs2o6sc44jvHHddMLJZACcoTmQ=s2560-w2560-h1330-rw",
+          "caption": "Painted pottery at Liza Moz'.",
+          "credit": "Photo via Google Maps"
+        }
+      },
+      {
+        "date": "",
+        "text": {
+          "headline": "Ice Chalet",
+          "text": "<p>Knoxville's first permanent ice rink opened in Bearden in 1962,, and it still offers a place to skate even in a Tennessee July. It hosts public skating, lessons, hockey and a <em>Nutcracker on Ice</em> show that has run since 1987.</p><p><strong>Good to know:</strong> bring a jacket. The rink stays cold no matter the weather outside.</p><p>100 Lebanon St (off Kingston Pike) · <a href=\"https://chaleticerinks.com/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
+        },
+        "location": { "lat": 35.94162, "lon": -83.980125, "zoom": 15, "line": true },
+        "media": {
+          "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9THnnH4BqSWBfk97O5y-8B4OBtN4gZEMSP8wfcix190zc94gGkDyGgGpBBzLcFeY7k0JwlFGJPwQCpN-fJTQj_G8nuAl--WFYFPSVg2ucWkVYrc9myz-NeCaZZXH3M6BFfSMC6_=s1360-w1360-h1020-rw",
+          "caption": "The rink at the Ice Chalet in Bearden.",
+          "credit": "Photo via Google Maps"
+        }
+      },
+      {
+        "date": "",
+        "text": {
+          "headline": "The World's Largest Rubik's Cube",
+          "text": "<p>Hungary built this 10-foot, 1,200-pound cube for its pavilion at the 1982 World's Fair, in honor of the cube's Hungarian inventor, Ernő Rubik. After the fair it sat rusting under an overpass until UT engineering students helped restore it.</p><p><strong>Good to know:</strong> it's on display inside the Knoxville Convention Center, in the upstairs walkway to the Holiday Inn, a short walk from the Sunsphere. You can see it for free.</p><p>World's Fair Park</p>"
+        },
+        "location": { "lat": 35.961196, "lon": -83.922447, "zoom": 16, "line": true },
+        "media": {
+          "url": "images/rubiks-cube.jpg",
+          "caption": "The giant Rubik's Cube from the 1982 World's Fair.",
+          "credit": "Photo: AppalachianCentrist / Wikimedia Commons, CC BY-SA 4.0"
+        }
+      },
+      {
+        "date": "",
+        "text": {
+          "headline": "The Phoenix Pharmacy & Fountain",
+          "text": "<p>It's a working pharmacy in front and an old-fashioned soda fountain in back, inside a century-old building on Gay Street. It opened in 2016 as a re-creation of a 1930s neighborhood drugstore, and it serves handmade ice cream, phosphates and malts.</p><p><strong>Good to know:</strong> the flavors change with the seasons, so ask what's new.</p><p>418 S Gay St</p>"
+        },
+        "location": { "lat": 35.965839, "lon": -83.918318, "zoom": 16, "line": true },
+        "media": {
+          "url": "https://lh3.googleusercontent.com/gps-cs-s/ANWiy9QKqqfLgQqBuisB1SpSyK-QzJa1SBsMVzq6lJLa4r17absmKEpSncSUkaCTI3qppTU8FaEGGAtyy-49nkZeao_dCEVhAYc6UfkNvctdAiZ04JTTk9Tso2yRQCIr-Idd85M-lvcu=s1360-w1360-h1020-rw",
+          "caption": "The soda fountain counter at the Phoenix.",
+          "credit": "Photo via Google Maps"
+        }
+      },
+      {
+        "date": "",
+        "text": {
+          "headline": "Sharp's Ridge Veterans Memorial Park",
+          "text": "<p>About ten minutes from downtown, a road runs along the top of this ridge to an overlook with views of downtown and the Smoky Mountains. In spring the ridge catches migrating songbirds, which makes it one of the best birding spots in the city.</p><p><strong>Good to know:</strong> the park is open from dawn to dusk, and a clear morning gives the best views.</p><p>Sharps Ridge Memorial Park Dr · <a href=\"https://www.knoxvilletn.gov/government/city_departments_offices/parks_and_recreation/parks/sharp_s_ridge_veterans_memorial_park\" target=\"_blank\" rel=\"noopener\">City of Knoxville</a></p>"
+        },
+        "location": { "lat": 36.0018, "lon": -83.94481, "zoom": 14, "line": true },
+        "media": {
+          "url": "images/sharps-ridge.jpg",
+          "caption": "North Knoxville seen from Sharp's Ridge.",
+          "credit": "Photo: Brian Stansberry / Wikimedia Commons, CC BY 3.0"
+        }
+      },
+      {
+        "date": "",
+        "text": {
+          "headline": "Knoxville Botanical Garden & Arboretum",
+          "text": "<p>The Howell family ran a plant nursery on this land in East Knoxville for about two centuries. It's now a free public garden of about 44 acres, with greenhouses, trails and more than two miles of hand-built stone walls left by the old nursery. The site was added to the National Register of Historic Places in 2022.</p><p><strong>Good to know:</strong> admission is free, and the stone walls and gatehouse look their best in the fall.</p><p>2743 Wimpole Ave · <a href=\"https://knoxgarden.org/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
+        },
+        "location": { "lat": 35.983069, "lon": -83.882441, "zoom": 15, "line": true },
+        "media": {
+          "url": "images/botanical-garden.jpg",
+          "caption": "The stone gatehouse at the Knoxville Botanical Garden.",
+          "credit": "Photo: Daderot / Wikimedia Commons, public domain"
+        }
+      },
+      {
+        "date": "",
+        "text": {
+          "headline": "Ancient Lore Village",
+          "text": "<p>Tucked into the hills of South Knoxville, this resort looks like a storybook: hobbit-style hillside homes, crooked cottages and themed gardens. It's set up as a boutique hotel and event space.</p><p><strong>Good to know:</strong> most visits are overnight stays or ticketed events, so book ahead.</p><p>7107 Sevierville Pike</p>"
+        },
+        "location": { "lat": 35.919803, "lon": -83.842719, "zoom": 14, "line": true },
+        "media": {
+          "url": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/knoxville/1-Ancient-Lore-Village-Hero-Shot-1-_EA130573-5056-BF65-D66556B3505A70D7-ea1304325056bf6_ea1307d6-5056-bf65-d6e72db2971c3cd7.jpg",
+          "caption": "Hillside cottages at Ancient Lore Village.",
+          "credit": "Photo: Ancient Lore Village via Visit Knoxville"
+        }
+      },
+      {
+        "date": "",
+        "text": {
+          "headline": "House Mountain",
+          "text": "<p>At about 2,064 feet, House Mountain is the highest point in Knox County. The state protects it as a natural area. A steep trail of roughly a mile climbs to the Crest Trail, where the overlooks take in the Smokies to the south and the Cumberlands to the north.</p><p><strong>Good to know:</strong> the climb is about 900 feet, so wear real shoes and bring water.</p><p>Trailhead on Hogskin Rd, Corryton · open sunrise to sunset · <a href=\"https://www.tn.gov/environment/natural-areas/what-we-do/sna/rv/house-mountain.html\" target=\"_blank\" rel=\"noopener\">TN State Natural Areas</a></p>"
+        },
+        "location": { "lat": 36.104915, "lon": -83.762481, "zoom": 13, "line": true },
+        "media": {
+          "url": "images/house-mountain.jpg",
+          "caption": "Looking southwest from an overlook on the crest of House Mountain.",
+          "credit": "Photo: Brian Stansberry / Wikimedia Commons, CC BY 3.0"
+        }
+      },
+      {
+        "date": "",
+        "text": {
+          "headline": "Lost Creek Flower Farm",
+          "text": "<p>The last stop is east of Knoxville in New Market (Jefferson County). At this pick-your-own farm you walk the rows and cut your own bouquet.</p><p><strong>Good to know:</strong> cut flowers are seasonal, so check the farm's hours before you make the drive.</p><p>1339 W Hwy 11E, New Market · <a href=\"https://visitjeffersoncountytn.com/directory/general/lost-creek-flower-farm/\" target=\"_blank\" rel=\"noopener\">Listing</a></p>"
+        },
+        "location": { "lat": 36.093153, "lon": -83.576573, "zoom": 13, "line": true },
+        "media": {
+          "url": "images/lost-creek-flower-farm.jpg",
+          "caption": "Rows of cut flowers at Lost Creek Flower Farm.",
+          "credit": ""
+        }
+      },
+      {
+        "date": "",
+        "text": {
+          "headline": "Sources & Credits",
+          "text": "<p>Facts come from each place's official website, the City of Knoxville, Tennessee State Natural Areas, the Knoxville History Project and Visit Knoxville. Hours and events change, so always check before you go.</p><p>Photos are credited on each slide. Wikimedia Commons images are used under their Creative Commons licenses. The map is &copy; OpenStreetMap contributors. Built with <a href=\"https://storymap.knightlab.com/\" target=\"_blank\" rel=\"noopener\">StoryMapJS</a> by Knight Lab.</p>"
+        },
+        "location": { "lat": 35.9606, "lon": -83.9207, "zoom": 10, "line": false },
+        "media": { "url": "", "caption": "", "credit": "" }
+      }
+    ]
+  }
+}

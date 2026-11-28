@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Knoxville's Hidden Gems: A StoryMap</title>
+<meta name="description" content="10 off-the-beaten-path places around Knoxville, Tennessee, from Cherokee Caverns to House Mountain, on an interactive map tour.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Knoxville's Hidden Gems">
+<meta property="og:description" content="10 off-the-beaten-path places around Knoxville, Tennessee, on an interactive map tour.">
+<meta property="og:image" content="images/knoxville-skyline.jpg">
+<link rel="stylesheet" href="https://cdn.knightlab.com/libs/storymapjs/latest/css/storymap.css">
+<script src="https://cdn.knightlab.com/libs/storymapjs/latest/js/storymap-min.js"></script>
+<style>
+  html, body { width: 100%; height: 100%; margin: 0; padding: 0; }
+  #storymap-embed { width: 100%; height: 100%; }
+  .fallback { font-family: system-ui, sans-serif; max-width: 40em; margin: 3em auto; padding: 0 1em; }
+</style>
+</head>
+<body>
+<div id="storymap-embed" role="main" aria-label="Interactive map tour of Knoxville's hidden gems"></div>
+<noscript><div class="fallback"><h1>Knoxville's Hidden Gems</h1><p>This interactive map needs JavaScript. The stops are listed in <a href="storymap.json">storymap.json</a>.</p></div></noscript>
+<script>
+  var storymap;
+  fetch('storymap.json')
+    .then(function (r) { return r.json(); })
+    .then(function (data) {
+      var params = new URLSearchParams(window.location.search);
+      var start = parseInt(params.get('start_at_slide') || '0', 10) || 0;
+      KLStoryMap.loadCSS('https://cdn.knightlab.com/libs/storymapjs/latest/css/fonts/font.default.css', function () {});
+      storymap = new KLStoryMap.StoryMap('storymap-embed', data, {
+        start_at_slide: start,
+        calculate_zoom: false
+      });
+      window.addEventListener('resize', function () { storymap.updateDisplay(); });
+    })
+    .catch(function (err) {
+      document.getElementById('storymap-embed').innerHTML =
+        '<div class="fallback"><h1>Knoxville\'s Hidden Gems</h1><p>The map failed to load. Please refresh the page.</p></div>';
+      console.error(err);
+    });
+</script>
+</body>
+</html>
