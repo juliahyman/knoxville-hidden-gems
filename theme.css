@@ -176,9 +176,10 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
   align-items: center !important;
   justify-content: center !important;
   border-radius: 50% !important;
-  background: var(--ink) !important;
+  background: var(--pin, var(--ink)) !important;
   background-image: none !important;
   border: 2px solid #fff !important;
+  transition: transform 0.15s ease;
   box-shadow: 0 2px 6px rgba(16, 24, 40, 0.3) !important;
   color: #fff !important;
   font: 600 12px/22px var(--sans) !important;
@@ -193,12 +194,13 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
   height: 40px !important;
   margin-left: -20px !important;
   margin-top: -20px !important;
-  background: var(--accent) !important;
+  border-width: 3px !important;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.55), 0 4px 14px rgba(16, 24, 40, 0.4) !important;
   z-index: 1000 !important;
 }
-#storymap-embed .vco-mapmarker-icon svg { width: 17px; height: 17px; display: block; pointer-events: none; }
+#storymap-embed .vco-mapmarker-icon svg { width: 18px; height: 18px; display: block; pointer-events: none; }
 #storymap-embed .vco-mapmarker-active.vco-mapmarker-icon svg { width: 22px; height: 22px; }
-#storymap-embed .vco-mapmarker-icon:hover { background: var(--accent) !important; }
+#storymap-embed .vco-mapmarker-icon:hover { filter: brightness(1.12); }
 #storymap-embed .marker-hidden { display: none !important; }
 
 /* ---------- Map chrome ---------- */

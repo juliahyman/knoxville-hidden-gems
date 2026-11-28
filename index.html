@@ -32,6 +32,7 @@
       var h = el.querySelector('.vco-headline-date');
       var label = slides[i] && slides[i].date;
       if (h && label && h.textContent !== label) h.textContent = label;
+      if (h && window.STOP_COLORS[i]) h.style.setProperty('color', window.STOP_COLORS[i], 'important');
     });
     var index = {};
     slides.forEach(function (s, i) { index[s.text.headline] = i; });
@@ -40,6 +41,7 @@
       if (i === undefined) return;
       if (i === slides.length - 1) { el.classList.add('marker-hidden'); return; }
       // StoryMapJS clears a pin's contents when it becomes active, so re-check for the icon.
+      el.style.setProperty('--pin', window.STOP_COLORS[i]);
       if (el.getAttribute('data-stop') !== String(i) || !el.querySelector('svg')) {
         el.setAttribute('data-stop', i);
         el.innerHTML = window.stopIconSvg(i);
