@@ -18,8 +18,8 @@
         "location": { "line": true },
         "media": {
           "url": "images/knoxville-skyline.jpg",
-          "caption": "Downtown Knoxville seen from the Tennessee River.",
-          "credit": "Photo: AppalachianCentrist / Wikimedia Commons, CC BY-SA 4.0"
+          "caption": "Downtown Knoxville and the Sunsphere from above.",
+          "credit": "Photo: iStock"
         }
       },
       {
@@ -71,7 +71,7 @@
         "media": {
           "url": "images/rubiks-cube.jpg",
           "caption": "The giant Rubik's Cube from the 1982 World's Fair.",
-          "credit": "Photo: AppalachianCentrist / Wikimedia Commons, CC BY-SA 4.0"
+          "credit": "Photo: Visit Knoxville"
         }
       },
       {
@@ -96,8 +96,8 @@
         "location": { "lat": 36.0018, "lon": -83.94481, "zoom": 14, "line": true },
         "media": {
           "url": "images/sharps-ridge.jpg",
-          "caption": "North Knoxville seen from Sharp's Ridge.",
-          "credit": "Photo: Brian Stansberry / Wikimedia Commons, CC BY 3.0"
+          "caption": "Aerial view along the crest of Sharp's Ridge.",
+          "credit": "Photo: Sharp's Ridge Veterans Heritage Site"
         }
       },
       {
@@ -109,8 +109,8 @@
         "location": { "lat": 35.983069, "lon": -83.882441, "zoom": 15, "line": true },
         "media": {
           "url": "images/botanical-garden.jpg",
-          "caption": "The stone gatehouse at the Knoxville Botanical Garden.",
-          "credit": "Photo: Daderot / Wikimedia Commons, public domain"
+          "caption": "A stone building from the old Howell Nurseries, framed by azaleas.",
+          "credit": "Photo via Google Maps"
         }
       },
       {
@@ -135,8 +135,8 @@
         "location": { "lat": 36.104915, "lon": -83.762481, "zoom": 13, "line": true },
         "media": {
           "url": "images/house-mountain.jpg",
-          "caption": "Looking southwest from an overlook on the crest of House Mountain.",
-          "credit": "Photo: Brian Stansberry / Wikimedia Commons, CC BY 3.0"
+          "caption": "The view from a rocky overlook on House Mountain.",
+          "credit": "Photo via Google Maps"
         }
       },
       {
@@ -156,7 +156,7 @@
         "date": "",
         "text": {
           "headline": "Sources & Credits",
-          "text": "<p>Facts come from each place's official website, the City of Knoxville, Tennessee State Natural Areas, the Knoxville History Project and Visit Knoxville. Hours and events change, so always check before you go.</p><p>Photos are credited on each slide. Wikimedia Commons images are used under their Creative Commons licenses. The map is &copy; OpenStreetMap contributors. Built with <a href=\"https://storymap.knightlab.com/\" target=\"_blank\" rel=\"noopener\">StoryMapJS</a> by Knight Lab.</p>"
+          "text": "<p>Facts come from each place's official website, the City of Knoxville, Tennessee State Natural Areas, the Knoxville History Project and Visit Knoxville. Hours and events change, so always check before you go.</p><p>Photos are credited on each slide. The map is &copy; OpenStreetMap contributors. Built with <a href=\"https://storymap.knightlab.com/\" target=\"_blank\" rel=\"noopener\">StoryMapJS</a> by Knight Lab.</p>"
         },
         "location": { "lat": 35.9606, "lon": -83.9207, "zoom": 10, "line": false },
         "media": { "url": "", "caption": "", "credit": "" }

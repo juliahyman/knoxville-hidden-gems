@@ -8,7 +8,7 @@ An interactive [StoryMapJS](https://storymap.knightlab.com/) tour of 10 off-the-
 
 - `index.html` loads StoryMapJS from Knight Lab's CDN and renders `storymap.json`.
 - `storymap.json` holds the story: one slide per place, with text, location, zoom and photo.
-- `images/` holds openly licensed photos from Wikimedia Commons, plus the flower farm photo from the original story.
+- `images/` holds the photos from the original story, resized to 1200x800 (3:2) so every slide lays out the same way.
 
 ## Editing
 
@@ -16,4 +16,4 @@ Edit `storymap.json` directly, commit, and push. GitHub Pages redeploys in about
 
 ## Credits
 
-Photo credits and licenses appear on each slide. Map data is © OpenStreetMap contributors.
+Photo credits appear on each slide. Map data is © OpenStreetMap contributors.
