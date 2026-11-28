@@ -7,6 +7,7 @@ An interactive [StoryMapJS](https://storymap.knightlab.com/) tour of 10 off-the-
 ## Files
 
 - `index.html` loads StoryMapJS from Knight Lab's CDN and renders `storymap.json`.
+- `theme.css` holds the visual design (fonts, colors, numbered pins, buttons). Change the colors in the `:root` block at the top.
 - `storymap.json` holds the story: one slide per place, with text, location, zoom and photo.
 - `images/` holds the photos from the original story, resized to 1200x800 (3:2) so every slide lays out the same way.
 
