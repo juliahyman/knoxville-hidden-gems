@@ -39,7 +39,8 @@
       var i = index[el.getAttribute('title')];
       if (i === undefined) return;
       if (i === slides.length - 1) { el.classList.add('marker-hidden'); return; }
-      if (el.getAttribute('data-stop') !== String(i)) {
+      // StoryMapJS clears a pin's contents when it becomes active, so re-check for the icon.
+      if (el.getAttribute('data-stop') !== String(i) || !el.querySelector('svg')) {
         el.setAttribute('data-stop', i);
         el.innerHTML = window.stopIconSvg(i);
       }
