@@ -1,0 +1,209 @@
+/* Knoxville's Hidden Gems: theme layered over StoryMapJS's default styles. */
+:root {
+  --ink: #1c2430;
+  --body: #3b4552;
+  --muted: #6b7480;
+  --line: #e4e6ea;
+  --accent: #c2410c;
+  --accent-soft: #fdf3ee;
+  --paper: #ffffff;
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(--paper); }
+#storymap-embed { width: 100%; height: 100%; }
+#storymap-embed, #storymap-embed .vco-storymap { font-family: var(--sans); color: var(--body); }
+
+/* ---------- Text column ---------- */
+#storymap-embed .vco-slide .vco-text { padding-top: 4px; }
+
+#storymap-embed .vco-headline-date {
+  font-family: var(--sans) !important;
+  font-size: 12px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.08em !important;
+  text-transform: uppercase !important;
+  color: var(--accent) !important;
+  margin: 0 0 10px !important;
+  line-height: 1.4 !important;
+}
+
+#storymap-embed .vco-headline {
+  font-family: var(--serif) !important;
+  font-weight: 600 !important;
+  font-size: 36px !important;
+  line-height: 1.12 !important;
+  letter-spacing: -0.015em !important;
+  text-transform: none !important;
+  color: var(--ink) !important;
+  margin: 0 0 14px !important;
+}
+
+#storymap-embed .vco-text-content p {
+  font-family: var(--sans) !important;
+  font-size: 15.5px !important;
+  line-height: 1.65 !important;
+  color: var(--body) !important;
+  margin: 0 0 14px !important;
+}
+
+#storymap-embed .vco-text-content p.lede {
+  font-size: 18px !important;
+  line-height: 1.6 !important;
+  color: var(--ink) !important;
+}
+
+#storymap-embed .vco-text-content p.tip {
+  background: var(--accent-soft);
+  border-left: 3px solid var(--accent);
+  border-radius: 0 8px 8px 0;
+  padding: 12px 14px !important;
+  font-size: 14.5px !important;
+  line-height: 1.55 !important;
+}
+#storymap-embed .vco-text-content p.tip strong {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 4px;
+}
+
+#storymap-embed .vco-text-content p.meta {
+  font-size: 13.5px !important;
+  color: var(--muted) !important;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+#storymap-embed .vco-text-content a {
+  color: var(--accent) !important;
+  font-weight: 500;
+  text-decoration: none !important;
+  border-bottom: 1px solid rgba(194, 65, 12, 0.3);
+}
+#storymap-embed .vco-text-content a:hover { border-bottom-color: var(--accent); }
+
+/* ---------- Photos ---------- */
+#storymap-embed .vco-media-image {
+  border-radius: 10px !important;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.06), 0 8px 24px rgba(16, 24, 40, 0.10) !important;
+  border: none !important;
+}
+#storymap-embed .vco-credit {
+  font-family: var(--sans) !important;
+  font-size: 11px !important;
+  color: var(--muted) !important;
+  letter-spacing: 0.01em;
+  margin-top: 8px !important;
+}
+#storymap-embed .vco-caption {
+  font-family: var(--sans) !important;
+  font-size: 13px !important;
+  line-height: 1.45 !important;
+  color: var(--body) !important;
+  margin-top: 2px !important;
+}
+
+/* ---------- "Begin the tour" button ---------- */
+#storymap-embed .vco-slide-calltoaction-button-text {
+  display: inline-block;
+  font-family: var(--sans) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.01em;
+  text-transform: none !important;
+  color: #fff !important;
+  background: var(--accent) !important;
+  border-radius: 999px !important;
+  padding: 12px 22px !important;
+  box-shadow: 0 6px 16px rgba(194, 65, 12, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+#storymap-embed .vco-slide-calltoaction-button-text:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 22px rgba(194, 65, 12, 0.3);
+}
+
+/* ---------- Previous / next arrows ---------- */
+#storymap-embed .vco-slidenav-icon {
+  background: var(--paper) !important;
+  color: var(--ink) !important;
+  border-radius: 999px !important;
+  box-shadow: 0 2px 10px rgba(16, 24, 40, 0.16) !important;
+}
+#storymap-embed .vco-slidenav-icon:before { color: var(--ink) !important; }
+#storymap-embed .vco-slidenav-previous:hover .vco-slidenav-icon,
+#storymap-embed .vco-slidenav-next:hover .vco-slidenav-icon { background: var(--ink) !important; }
+#storymap-embed .vco-slidenav-previous:hover .vco-slidenav-icon:before,
+#storymap-embed .vco-slidenav-next:hover .vco-slidenav-icon:before { color: #fff !important; }
+#storymap-embed .vco-slidenav-title,
+#storymap-embed .vco-slidenav-description { display: none !important; }
+
+/* ---------- Top menu ---------- */
+#storymap-embed .vco-menubar { top: 12px !important; left: 12px !important; }
+#storymap-embed .vco-menubar-button {
+  font-family: var(--sans) !important;
+  font-size: 12.5px !important;
+  font-weight: 500 !important;
+  color: var(--ink) !important;
+  background: rgba(255, 255, 255, 0.95) !important;
+  border: 1px solid var(--line) !important;
+  border-radius: 999px !important;
+  padding: 6px 12px !important;
+  margin-right: 6px !important;
+  box-shadow: 0 1px 3px rgba(16, 24, 40, 0.08);
+}
+#storymap-embed .vco-menubar-button:hover { background: var(--ink) !important; color: #fff !important; border-color: var(--ink) !important; }
+
+/* ---------- Numbered map pins ---------- */
+#storymap-embed .vco-mapmarker-icon,
+#storymap-embed .vco-mapmarker-active.vco-mapmarker-icon {
+  width: 26px !important;
+  height: 26px !important;
+  margin-left: -13px !important;
+  margin-top: -13px !important;
+  border-radius: 50% !important;
+  background: var(--ink) !important;
+  background-image: none !important;
+  border: 2px solid #fff !important;
+  box-shadow: 0 2px 6px rgba(16, 24, 40, 0.3) !important;
+  color: #fff !important;
+  font: 600 12px/22px var(--sans) !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+  opacity: 1 !important;
+}
+#storymap-embed .vco-mapmarker-icon:before,
+#storymap-embed .vco-mapmarker-icon:after { display: none !important; }
+#storymap-embed .vco-mapmarker-active.vco-mapmarker-icon {
+  width: 34px !important;
+  height: 34px !important;
+  margin-left: -17px !important;
+  margin-top: -17px !important;
+  background: var(--accent) !important;
+  font: 600 14px/30px var(--sans) !important;
+  z-index: 1000 !important;
+}
+#storymap-embed .marker-hidden { display: none !important; }
+
+/* ---------- Map chrome ---------- */
+#storymap-embed .leaflet-control-minimap {
+  border-radius: 10px !important;
+  border: 2px solid #fff !important;
+  box-shadow: 0 2px 10px rgba(16, 24, 40, 0.18) !important;
+  overflow: hidden;
+}
+#storymap-embed .leaflet-control-attribution {
+  font-family: var(--sans) !important;
+  font-size: 10.5px !important;
+  background: rgba(255, 255, 255, 0.85) !important;
+  border-radius: 6px 0 0 0;
+}
+
+/* ---------- Fallback ---------- */
+.fallback { font-family: var(--sans); color: var(--body); max-width: 40em; margin: 3em auto; padding: 0 1em; }
+.fallback h1 { font-family: var(--serif); color: var(--ink); }

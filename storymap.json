@@ -1,19 +1,21 @@
 {
   "storymap": {
     "language": "en",
-    "map_type": "osm:standard",
+    "map_type": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
+    "map_subdomains": "abcd",
+    "attribution": "&copy; OpenStreetMap contributors &copy; CARTO",
     "map_as_image": false,
     "call_to_action": true,
-    "call_to_action_text": "Start the tour",
-    "line_color": "#FF8200",
-    "line_weight": 4,
+    "call_to_action_text": "Begin the tour",
+    "line_color": "#C2410C",
+    "line_weight": 3,
     "slides": [
       {
         "type": "overview",
-        "date": "",
+        "date": "A self-guided tour · 10 stops",
         "text": {
           "headline": "Knoxville's Hidden Gems",
-          "text": "<p>Skip the usual stops. These 10 places, from a cave west of town to a flower field out in New Market, are the ones locals tell their friends about.</p><p>The tour runs roughly <strong>west to east</strong>, so you can follow the orange line as a day-trip route. Click <em>Start the tour</em> or use the arrows to move between stops.</p>"
+          "text": "<p class=\"lede\">Skip the usual stops. These ten places, from a cave west of town to a flower field out in New Market, are the ones locals tell their friends about.</p><p class=\"meta\">The tour runs west to east, so you can follow the line as a day-trip route.</p>"
         },
         "location": { "line": true },
         "media": {
@@ -23,10 +25,10 @@
         }
       },
       {
-        "date": "",
+        "date": "Stop 1 of 10 · West Knox County",
         "text": {
           "headline": "Historic Cherokee Caverns",
-          "text": "<p>A farmer named Robert Crudgington found this cave in 1854 after he noticed fog seeping out between the rocks on his land. Over the next century it went by Caveman's Palace, Caverns of the Ridge and several other names before it settled on Cherokee Caverns.</p><p><strong>Good to know:</strong> the cave mostly opens for special events, such as underground movie nights and a holiday lights tour, so check the schedule before you drive out.</p><p>8524 Oak Ridge Hwy · <a href=\"https://www.historiccherokeecaverns.com/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
+          "text": "<p>A farmer named Robert Crudgington found this cave in 1854 after he noticed fog seeping out between the rocks on his land. Over the next century it went by Caveman's Palace, Caverns of the Ridge and several other names before it settled on Cherokee Caverns.</p><p class=\"tip\"><strong>Good to know</strong>The cave mostly opens for special events, such as underground movie nights and a holiday lights tour, so check the schedule before you drive out.</p><p class=\"meta\">8524 Oak Ridge Hwy · <a href=\"https://www.historiccherokeecaverns.com/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
         },
         "location": { "lat": 35.97982, "lon": -84.164833, "zoom": 13, "line": true },
         "media": {
@@ -36,10 +38,10 @@
         }
       },
       {
-        "date": "",
+        "date": "Stop 2 of 10 · West Knoxville",
         "text": {
           "headline": "Liza Moz' Paint Your Own Pottery",
-          "text": "<p>Pick a blank mug, plate or figurine off the shelf, paint it however you like, and the studio glazes and kiln-fires it for you. It's an easy rainy-day plan, a cheap date, or a way to make a gift.</p><p><strong>Good to know:</strong> your piece goes into the kiln after you leave, so plan on a return trip to pick it up.</p><p>1645 Downtown West Blvd · <a href=\"https://lizamozpottery.com/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
+          "text": "<p>Pick a blank mug, plate or figurine off the shelf, paint it however you like, and the studio glazes and kiln-fires it for you. It's an easy rainy-day plan, a cheap date, or a way to make a gift.</p><p class=\"tip\"><strong>Good to know</strong>Your piece goes into the kiln after you leave, so plan on a return trip to pick it up.</p><p class=\"meta\">1645 Downtown West Blvd · <a href=\"https://lizamozpottery.com/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
         },
         "location": { "lat": 35.922495, "lon": -84.052537, "zoom": 15, "line": true },
         "media": {
@@ -49,10 +51,10 @@
         }
       },
       {
-        "date": "",
+        "date": "Stop 3 of 10 · Bearden",
         "text": {
           "headline": "Ice Chalet",
-          "text": "<p>Knoxville's first permanent ice rink opened in Bearden in 1962,, and it still offers a place to skate even in a Tennessee July. It hosts public skating, lessons, hockey and a <em>Nutcracker on Ice</em> show that has run since 1987.</p><p><strong>Good to know:</strong> bring a jacket. The rink stays cold no matter the weather outside.</p><p>100 Lebanon St (off Kingston Pike) · <a href=\"https://chaleticerinks.com/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
+          "text": "<p>Knoxville's first permanent ice rink opened in Bearden in 1962, and it still offers a place to skate even in a Tennessee July. It hosts public skating, lessons, hockey and a <em>Nutcracker on Ice</em> show that has run since 1987.</p><p class=\"tip\"><strong>Good to know</strong>Bring a jacket. The rink stays cold no matter the weather outside.</p><p class=\"meta\">100 Lebanon St, off Kingston Pike · <a href=\"https://chaleticerinks.com/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
         },
         "location": { "lat": 35.94162, "lon": -83.980125, "zoom": 15, "line": true },
         "media": {
@@ -62,10 +64,10 @@
         }
       },
       {
-        "date": "",
+        "date": "Stop 4 of 10 · World's Fair Park",
         "text": {
           "headline": "The World's Largest Rubik's Cube",
-          "text": "<p>Hungary built this 10-foot, 1,200-pound cube for its pavilion at the 1982 World's Fair, in honor of the cube's Hungarian inventor, Ernő Rubik. After the fair it sat rusting under an overpass until UT engineering students helped restore it.</p><p><strong>Good to know:</strong> it's on display inside the Knoxville Convention Center, in the upstairs walkway to the Holiday Inn, a short walk from the Sunsphere. You can see it for free.</p><p>World's Fair Park</p>"
+          "text": "<p>Hungary built this 10-foot, 1,200-pound cube for its pavilion at the 1982 World's Fair, in honor of the cube's Hungarian inventor, Ernő Rubik. After the fair it sat rusting under an overpass until UT engineering students helped restore it.</p><p class=\"tip\"><strong>Good to know</strong>It's on display inside the Knoxville Convention Center, in the upstairs walkway to the Holiday Inn, a short walk from the Sunsphere. You can see it for free.</p><p class=\"meta\">Knoxville Convention Center · World's Fair Park</p>"
         },
         "location": { "lat": 35.961196, "lon": -83.922447, "zoom": 16, "line": true },
         "media": {
@@ -75,10 +77,10 @@
         }
       },
       {
-        "date": "",
+        "date": "Stop 5 of 10 · Downtown",
         "text": {
           "headline": "The Phoenix Pharmacy & Fountain",
-          "text": "<p>It's a working pharmacy in front and an old-fashioned soda fountain in back, inside a century-old building on Gay Street. It opened in 2016 as a re-creation of a 1930s neighborhood drugstore, and it serves handmade ice cream, phosphates and malts.</p><p><strong>Good to know:</strong> the flavors change with the seasons, so ask what's new.</p><p>418 S Gay St</p>"
+          "text": "<p>It's a working pharmacy in front and an old-fashioned soda fountain in back, inside a century-old building on Gay Street. It opened in 2016 as a re-creation of a 1930s neighborhood drugstore, and it serves handmade ice cream, phosphates and malts.</p><p class=\"tip\"><strong>Good to know</strong>The flavors change with the seasons, so ask what's new.</p><p class=\"meta\">418 S Gay St</p>"
         },
         "location": { "lat": 35.965839, "lon": -83.918318, "zoom": 16, "line": true },
         "media": {
@@ -88,10 +90,10 @@
         }
       },
       {
-        "date": "",
+        "date": "Stop 6 of 10 · North Knoxville",
         "text": {
           "headline": "Sharp's Ridge Veterans Memorial Park",
-          "text": "<p>About ten minutes from downtown, a road runs along the top of this ridge to an overlook with views of downtown and the Smoky Mountains. In spring the ridge catches migrating songbirds, which makes it one of the best birding spots in the city.</p><p><strong>Good to know:</strong> the park is open from dawn to dusk, and a clear morning gives the best views.</p><p>Sharps Ridge Memorial Park Dr · <a href=\"https://www.knoxvilletn.gov/government/city_departments_offices/parks_and_recreation/parks/sharp_s_ridge_veterans_memorial_park\" target=\"_blank\" rel=\"noopener\">City of Knoxville</a></p>"
+          "text": "<p>About ten minutes from downtown, a road runs along the top of this ridge to an overlook with views of downtown and the Smoky Mountains. In spring the ridge catches migrating songbirds, which makes it one of the best birding spots in the city.</p><p class=\"tip\"><strong>Good to know</strong>The park is open from dawn to dusk, and a clear morning gives the best views.</p><p class=\"meta\">Sharps Ridge Memorial Park Dr · <a href=\"https://www.knoxvilletn.gov/government/city_departments_offices/parks_and_recreation/parks/sharp_s_ridge_veterans_memorial_park\" target=\"_blank\" rel=\"noopener\">City of Knoxville</a></p>"
         },
         "location": { "lat": 36.0018, "lon": -83.94481, "zoom": 14, "line": true },
         "media": {
@@ -101,10 +103,10 @@
         }
       },
       {
-        "date": "",
+        "date": "Stop 7 of 10 · East Knoxville",
         "text": {
           "headline": "Knoxville Botanical Garden & Arboretum",
-          "text": "<p>The Howell family ran a plant nursery on this land in East Knoxville for about two centuries. It's now a free public garden of about 44 acres, with greenhouses, trails and more than two miles of hand-built stone walls left by the old nursery. The site was added to the National Register of Historic Places in 2022.</p><p><strong>Good to know:</strong> admission is free, and the stone walls and gatehouse look their best in the fall.</p><p>2743 Wimpole Ave · <a href=\"https://knoxgarden.org/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
+          "text": "<p>The Howell family ran a plant nursery on this land for about two centuries. It's now a free public garden of about 44 acres, with greenhouses, trails and more than two miles of hand-built stone walls left by the old nursery. The site was added to the National Register of Historic Places in 2022.</p><p class=\"tip\"><strong>Good to know</strong>Admission is free, and the stone walls and gatehouse look their best in the fall.</p><p class=\"meta\">2743 Wimpole Ave · <a href=\"https://knoxgarden.org/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
         },
         "location": { "lat": 35.983069, "lon": -83.882441, "zoom": 15, "line": true },
         "media": {
@@ -114,10 +116,10 @@
         }
       },
       {
-        "date": "",
+        "date": "Stop 8 of 10 · South Knoxville",
         "text": {
           "headline": "Ancient Lore Village",
-          "text": "<p>Tucked into the hills of South Knoxville, this resort looks like a storybook: hobbit-style hillside homes, crooked cottages and themed gardens. It's set up as a boutique hotel and event space.</p><p><strong>Good to know:</strong> most visits are overnight stays or ticketed events, so book ahead.</p><p>7107 Sevierville Pike</p>"
+          "text": "<p>Tucked into the hills of South Knoxville, this resort looks like a storybook: hobbit-style hillside homes, crooked cottages and themed gardens. It's set up as a boutique hotel and event space.</p><p class=\"tip\"><strong>Good to know</strong>Most visits are overnight stays or ticketed events, so book ahead.</p><p class=\"meta\">7107 Sevierville Pike</p>"
         },
         "location": { "lat": 35.919803, "lon": -83.842719, "zoom": 14, "line": true },
         "media": {
@@ -127,10 +129,10 @@
         }
       },
       {
-        "date": "",
+        "date": "Stop 9 of 10 · Corryton",
         "text": {
           "headline": "House Mountain",
-          "text": "<p>At about 2,064 feet, House Mountain is the highest point in Knox County. The state protects it as a natural area. A steep trail of roughly a mile climbs to the Crest Trail, where the overlooks take in the Smokies to the south and the Cumberlands to the north.</p><p><strong>Good to know:</strong> the climb is about 900 feet, so wear real shoes and bring water.</p><p>Trailhead on Hogskin Rd, Corryton · open sunrise to sunset · <a href=\"https://www.tn.gov/environment/natural-areas/what-we-do/sna/rv/house-mountain.html\" target=\"_blank\" rel=\"noopener\">TN State Natural Areas</a></p>"
+          "text": "<p>At about 2,064 feet, House Mountain is the highest point in Knox County. The state protects it as a natural area. A steep trail of roughly a mile climbs to the Crest Trail, where the overlooks take in the Smokies to the south and the Cumberlands to the north.</p><p class=\"tip\"><strong>Good to know</strong>The climb is about 900 feet, so wear real shoes and bring water.</p><p class=\"meta\">Trailhead on Hogskin Rd · Open sunrise to sunset · <a href=\"https://www.tn.gov/environment/natural-areas/what-we-do/sna/rv/house-mountain.html\" target=\"_blank\" rel=\"noopener\">TN State Natural Areas</a></p>"
         },
         "location": { "lat": 36.104915, "lon": -83.762481, "zoom": 13, "line": true },
         "media": {
@@ -140,10 +142,10 @@
         }
       },
       {
-        "date": "",
+        "date": "Stop 10 of 10 · New Market",
         "text": {
           "headline": "Lost Creek Flower Farm",
-          "text": "<p>The last stop is east of Knoxville in New Market (Jefferson County). At this pick-your-own farm you walk the rows and cut your own bouquet.</p><p><strong>Good to know:</strong> cut flowers are seasonal, so check the farm's hours before you make the drive.</p><p>1339 W Hwy 11E, New Market · <a href=\"https://visitjeffersoncountytn.com/directory/general/lost-creek-flower-farm/\" target=\"_blank\" rel=\"noopener\">Listing</a></p>"
+          "text": "<p>The last stop is east of Knoxville in New Market (Jefferson County). At this pick-your-own farm you walk the rows and cut your own bouquet.</p><p class=\"tip\"><strong>Good to know</strong>Cut flowers are seasonal, so check the farm's hours before you make the drive.</p><p class=\"meta\">1339 W Hwy 11E, New Market · <a href=\"https://visitjeffersoncountytn.com/directory/general/lost-creek-flower-farm/\" target=\"_blank\" rel=\"noopener\">Listing</a></p>"
         },
         "location": { "lat": 36.093153, "lon": -83.576573, "zoom": 13, "line": true },
         "media": {
@@ -153,10 +155,10 @@
         }
       },
       {
-        "date": "",
+        "date": "About this tour",
         "text": {
           "headline": "Sources & Credits",
-          "text": "<p>Facts come from each place's official website, the City of Knoxville, Tennessee State Natural Areas, the Knoxville History Project and Visit Knoxville. Hours and events change, so always check before you go.</p><p>Photos are credited on each slide. The map is &copy; OpenStreetMap contributors. Built with <a href=\"https://storymap.knightlab.com/\" target=\"_blank\" rel=\"noopener\">StoryMapJS</a> by Knight Lab.</p>"
+          "text": "<p>Facts come from each place's official website, the City of Knoxville, Tennessee State Natural Areas, the Knoxville History Project and Visit Knoxville. Hours and events change, so always check before you go.</p><p class=\"meta\">Photos are credited on each slide. Map data &copy; OpenStreetMap contributors, map style &copy; CARTO. Built with <a href=\"https://storymap.knightlab.com/\" target=\"_blank\" rel=\"noopener\">StoryMapJS</a> by Knight Lab.</p>"
         },
         "location": { "lat": 35.9606, "lon": -83.9207, "zoom": 10, "line": false },
         "media": { "url": "", "caption": "", "credit": "" }
