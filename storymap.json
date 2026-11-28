@@ -30,7 +30,7 @@
         },
         "location": { "lat": 35.97982, "lon": -84.164833, "zoom": 13, "line": true },
         "media": {
-          "url": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/knoxville/12227693_966026980131059_2508277953742764928_n0-8d77685b5056a34_8d776967-5056-a348-3a82da6dd8197fa3.jpg",
+          "url": "images/cherokee-caverns.jpg",
           "caption": "Inside Historic Cherokee Caverns.",
           "credit": "Photo: Historic Cherokee Caverns via Visit Knoxville"
         }
@@ -121,7 +121,7 @@
         },
         "location": { "lat": 35.919803, "lon": -83.842719, "zoom": 14, "line": true },
         "media": {
-          "url": "https://assets.simpleviewinc.com/simpleview/image/upload/crm/knoxville/1-Ancient-Lore-Village-Hero-Shot-1-_EA130573-5056-BF65-D66556B3505A70D7-ea1304325056bf6_ea1307d6-5056-bf65-d6e72db2971c3cd7.jpg",
+          "url": "images/ancient-lore-village.jpg",
           "caption": "Hillside cottages at Ancient Lore Village.",
           "credit": "Photo: Ancient Lore Village via Visit Knoxville"
         }
