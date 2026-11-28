@@ -22,7 +22,7 @@
 <noscript><div class="fallback"><h1>Knoxville's Hidden Gems</h1><p>This interactive map needs JavaScript. The stops are listed in <a href="storymap.json">storymap.json</a>.</p></div></noscript>
 <script>
   var storymap;
-  fetch('storymap.json')
+  fetch('storymap.json', { cache: 'no-cache' })
     .then(function (r) { return r.json(); })
     .then(function (data) {
       var params = new URLSearchParams(window.location.search);
