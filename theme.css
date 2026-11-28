@@ -210,6 +210,19 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
   border-radius: 6px 0 0 0;
 }
 
+/* ---------- Phones ---------- */
+@media (max-width: 600px) {
+  #storymap-embed .vco-headline { font-size: 26px !important; margin-bottom: 10px !important; }
+  #storymap-embed .vco-headline-date { font-size: 11px !important; margin-bottom: 6px !important; }
+  #storymap-embed .vco-text-content p { font-size: 15px !important; }
+  #storymap-embed .vco-text-content p.lede { font-size: 16.5px !important; }
+  #storymap-embed .vco-slidenav-icon:before {
+    width: 34px !important; height: 34px !important; line-height: 34px !important; font-size: 14px !important;
+  }
+  #storymap-embed .vco-menubar-button { font-size: 11.5px !important; padding: 5px 10px !important; }
+  #storymap-embed .leaflet-control-attribution { font-size: 9px !important; }
+}
+
 /* ---------- Fallback ---------- */
 .fallback { font-family: var(--sans); color: var(--body); max-width: 40em; margin: 3em auto; padding: 0 1em; }
 .fallback h1 { font-family: var(--serif); color: var(--ink); }
