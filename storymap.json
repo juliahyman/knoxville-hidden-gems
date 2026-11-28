@@ -1,9 +1,8 @@
 {
   "storymap": {
     "language": "en",
-    "map_type": "https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png",
-    "map_subdomains": "abcd",
-    "attribution": "&copy; OpenStreetMap contributors &copy; CARTO",
+    "map_type": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+    "attribution": "Tiles &copy; Esri &mdash; Esri, HERE, Garmin, &copy; OpenStreetMap contributors",
     "map_as_image": false,
     "call_to_action": true,
     "call_to_action_text": "Begin the tour",
@@ -158,7 +157,7 @@
         "date": "About this tour",
         "text": {
           "headline": "Sources & Credits",
-          "text": "<p>Facts come from each place's official website, the City of Knoxville, Tennessee State Natural Areas, the Knoxville History Project and Visit Knoxville. Hours and events change, so always check before you go.</p><p class=\"meta\">Photos are credited on each slide. Map data &copy; OpenStreetMap contributors, map style &copy; CARTO. Built with <a href=\"https://storymap.knightlab.com/\" target=\"_blank\" rel=\"noopener\">StoryMapJS</a> by Knight Lab.</p>"
+          "text": "<p>Facts come from each place's official website, the City of Knoxville, Tennessee State Natural Areas, the Knoxville History Project and Visit Knoxville. Hours and events change, so always check before you go.</p><p class=\"meta\">Photos are credited on each slide. Map tiles &copy; Esri, with data from HERE, Garmin and OpenStreetMap contributors. Built with <a href=\"https://storymap.knightlab.com/\" target=\"_blank\" rel=\"noopener\">StoryMapJS</a> by Knight Lab.</p>"
         },
         "location": { "lat": 35.9606, "lon": -83.9207, "zoom": 10, "line": false },
         "media": { "url": "", "caption": "", "credit": "" }

@@ -24,8 +24,14 @@
 <script>
   var storymap;
 
-  // Number each map pin to match its stop, and hide the pin for the credits slide.
+  // Number each map pin to match its stop, hide the credits-slide pin,
+  // and show each slide's "Stop N of 10" label above its headline.
   function numberMarkers(slides) {
+    document.querySelectorAll('.vco-slide').forEach(function (el, i) {
+      var h = el.querySelector('.vco-headline-date');
+      var label = slides[i] && slides[i].date;
+      if (h && label && h.textContent !== label) h.textContent = label;
+    });
     var index = {};
     slides.forEach(function (s, i) { index[s.text.headline] = i; });
     document.querySelectorAll('.vco-mapmarker-icon').forEach(function (el) {
