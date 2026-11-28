@@ -43,7 +43,7 @@
         },
         "location": { "lat": 35.922495, "lon": -84.052537, "zoom": 15, "line": true },
         "media": {
-          "url": "images/liza-moz-pottery.webp",
+          "url": "images/liza-moz-pottery.jpg",
           "caption": "Painted pottery at Liza Moz'.",
           "credit": "Photo via Google Maps"
         }
@@ -56,7 +56,7 @@
         },
         "location": { "lat": 35.94162, "lon": -83.980125, "zoom": 15, "line": true },
         "media": {
-          "url": "images/ice-chalet.webp",
+          "url": "images/ice-chalet.jpg",
           "caption": "The rink at the Ice Chalet in Bearden.",
           "credit": "Photo via Google Maps"
         }
@@ -82,7 +82,7 @@
         },
         "location": { "lat": 35.965839, "lon": -83.918318, "zoom": 16, "line": true },
         "media": {
-          "url": "images/phoenix-pharmacy.webp",
+          "url": "images/phoenix-pharmacy.jpg",
           "caption": "The soda fountain counter at the Phoenix.",
           "credit": "Photo via Google Maps"
         }
