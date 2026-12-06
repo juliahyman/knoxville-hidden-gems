@@ -26,25 +26,7 @@
         }
       },
       {
-        "date": "Stop 1 of 15 · Farragut",
-        "text": {
-          "headline": "Painting with a Twist (Farragut)",
-          "text": "<p>At this paint-and-sip studio, an artist at the front of the room leads everyone through the same painting one step at a time. Classes run about two hours, you don't need any experience, and everyone goes home with a finished canvas. The company is a national franchise, and the Farragut studio is locally owned.</p><p class=\"tip\"><strong>Good to know</strong>It's BYOB. Bring wine, beer or other drinks and snacks, but no hard liquor. The studio opens only for scheduled classes, so reserve a seat online.</p><p class=\"meta\">Farragut studio: 10939 Kingston Pike, Farragut, TN 37934 · <a href=\"https://www.paintingwithatwist.com/studio/knoxville/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
-        },
-        "location": {
-          "lat": 35.891488,
-          "lon": -84.146907,
-          "zoom": 15,
-          "line": true
-        },
-        "media": {
-          "url": "<iframe src=\"https://www.instagram.com/reel/DYc2aZnjHa6/embed/\" title=\"Instagram reel from Painting with a Twist Farragut\" width=\"100%\" height=\"100%\" frameborder=\"0\" scrolling=\"no\" allowfullscreen></iframe>",
-          "caption": "A class at the Farragut studio.",
-          "credit": "Video: <a href=\"https://www.instagram.com/reel/DYc2aZnjHa6/\" target=\"_blank\" rel=\"noopener\">@pwatfarragut on Instagram</a>"
-        }
-      },
-      {
-        "date": "Stop 2 of 15 · West Knox County",
+        "date": "Stop 1 of 15 · West Knox County",
         "text": {
           "headline": "Historic Cherokee Caverns",
           "text": "<p>A farmer named Robert Crudgington found this cave in 1854 after he noticed fog seeping out between the rocks on his land. Over the next century it went by Caveman's Palace, Caverns of the Ridge and several other names before it settled on Cherokee Caverns.</p><p class=\"tip\"><strong>Good to know</strong>The cave mostly opens for special events, such as underground movie nights and a holiday lights tour, so check the schedule before you drive out.</p><p class=\"meta\">8524 Oak Ridge Hwy · <a href=\"https://www.historiccherokeecaverns.com/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
@@ -59,6 +41,24 @@
           "url": "images/cherokee-caverns.jpg",
           "caption": "Inside Historic Cherokee Caverns.",
           "credit": "Photo: Historic Cherokee Caverns via Visit Knoxville"
+        }
+      },
+      {
+        "date": "Stop 2 of 15 · Northwest Knoxville",
+        "text": {
+          "headline": "Painting with a Twist",
+          "text": "<p>At this paint-and-sip studio, an artist at the front of the room leads everyone through the same painting one step at a time. Classes run about two hours, you don't need any experience, and everyone goes home with a finished canvas. The main stop is the studio on Callahan Drive, in the Target shopping center, and there's a second one in Farragut.</p><p class=\"tip\"><strong>Good to know</strong>It's BYOB. Bring wine, beer or other drinks and snacks, but no hard liquor. Reserve your seat online before you go.</p><div class=\"reel\"><iframe src=\"https://www.instagram.com/reel/DYc2aZnjHa6/embed/\" title=\"Instagram reel of a class at Painting with a Twist in Farragut\" loading=\"lazy\" scrolling=\"no\" allowfullscreen></iframe></div><p class=\"meta\">Video: a class at the Farragut studio, from <a href=\"https://www.instagram.com/reel/DYc2aZnjHa6/\" target=\"_blank\" rel=\"noopener\">@pwatfarragut on Instagram</a></p><p class=\"meta\">2415 Callahan Dr · <a href=\"https://www.paintingwithatwist.com/studio/knoxville-powell/\" target=\"_blank\" rel=\"noopener\">Website</a><br>Also in Farragut: 10939 Kingston Pike · <a href=\"https://www.paintingwithatwist.com/studio/knoxville/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
+        },
+        "location": {
+          "lat": 36.00918,
+          "lon": -84.02008,
+          "zoom": 15,
+          "line": true
+        },
+        "media": {
+          "url": "images/painting-with-a-twist.jpg",
+          "caption": "Finished canvases from a Painting with a Twist class.",
+          "credit": "Photo: Painting with a Twist"
         }
       },
       {

@@ -3,8 +3,8 @@
 // STOP_COLORS sets the pin's background and the color of the "Stop N of 15" label.
 
 window.STOP_COLORS = {
-  1: '#8E2C5A',  // Painting with a Twist: wine
-  2: '#6B4F3A',  // Cherokee Caverns: stone brown
+  1: '#6B4F3A',  // Cherokee Caverns: stone brown
+  2: '#8E2C5A',  // Painting with a Twist: wine
   3: '#D9622B',  // Liza Moz' Pottery: terracotta
   4: '#6F7A1F',  // Holy Land Market: olive
   5: '#2E8BC0',  // Ice Chalet: ice blue
@@ -23,14 +23,14 @@ window.STOP_COLORS = {
 function fill(color, d) { return '<path d="' + d + '" fill="' + color + '" stroke="none"/>'; }
 
 window.STOP_ICONS = {
-  // 1. Artist's palette with paint dabs
-  1: fill('#F6D6E4', 'M12 3C7 3 3 6.6 3 11.5S6.8 21 11 21c1.5 0 2-1 2-2s-.8-1.5-.8-2.5 1-2 2.3-2H17c2.5 0 4-1.7 4-4C21 6.3 17 3 12 3z') +
+  // 1. Cave mouth in a hillside, with stalactites
+  1: fill('#2B1D12', 'M8 21v-3.5a4 4 0 0 1 8 0V21z') +
+     '<path d="M2 21C2 11.5 6.5 5 12 5s10 6.5 10 16"/><path d="M8 21v-3.5a4 4 0 0 1 8 0V21"/><path d="M2 21h20"/><path d="M9.5 7.5v2M12 7v3M14.5 7.5v2"/>',
+
+  // 2. Artist's palette with paint dabs
+  2: fill('#F6D6E4', 'M12 3C7 3 3 6.6 3 11.5S6.8 21 11 21c1.5 0 2-1 2-2s-.8-1.5-.8-2.5 1-2 2.3-2H17c2.5 0 4-1.7 4-4C21 6.3 17 3 12 3z') +
      '<circle cx="7.5" cy="11" r="1.5" fill="#E63946" stroke="none"/><circle cx="10" cy="7" r="1.5" fill="#FFD23F" stroke="none"/><circle cx="14.5" cy="7" r="1.5" fill="#1D6FE0" stroke="none"/><circle cx="17.5" cy="10.5" r="1.5" fill="#3A9D4F" stroke="none"/>' +
      '<path d="M12 3C7 3 3 6.6 3 11.5S6.8 21 11 21c1.5 0 2-1 2-2s-.8-1.5-.8-2.5 1-2 2.3-2H17c2.5 0 4-1.7 4-4C21 6.3 17 3 12 3z"/>',
-
-  // 2. Cave mouth in a hillside, with stalactites
-  2: fill('#2B1D12', 'M8 21v-3.5a4 4 0 0 1 8 0V21z') +
-     '<path d="M2 21C2 11.5 6.5 5 12 5s10 6.5 10 16"/><path d="M8 21v-3.5a4 4 0 0 1 8 0V21"/><path d="M2 21h20"/><path d="M9.5 7.5v2M12 7v3M14.5 7.5v2"/>',
 
   // 3. Vase
   3: fill('#F6B48A', 'M10 6C7 7.5 5 10.5 5 14c0 4 3 7 7 7s7-3 7-7c0-3.5-2-6.5-5-8z') +
