@@ -11,12 +11,14 @@
     "slides": [
       {
         "type": "overview",
-        "date": "A self-guided tour · 10 stops",
+        "date": "A self-guided tour · 15 stops",
         "text": {
           "headline": "Knoxville's Hidden Gems",
-          "text": "<p class=\"lede\">Skip the usual stops. Browse ten lesser-known places around Knoxville worth checking out.</p><p class=\"meta\">Click through to explore ten spots in and around Knoxville.</p>"
+          "text": "<p class=\"lede\">Skip the usual stops. Browse fifteen lesser-known places around Knoxville worth checking out.</p><p class=\"meta\">Click through to explore fifteen spots in and around Knoxville.</p>"
         },
-        "location": { "line": true },
+        "location": {
+          "line": true
+        },
         "media": {
           "url": "images/knoxville-sunset.jpg",
           "caption": "The Sunsphere and downtown Knoxville at sunset.",
@@ -24,12 +26,35 @@
         }
       },
       {
-        "date": "Stop 1 of 10 · West Knox County",
+        "date": "Stop 1 of 15 · Farragut",
+        "text": {
+          "headline": "Painting with a Twist",
+          "text": "<p>At this paint-and-sip studio, an artist at the front of the room leads everyone through the same painting one step at a time. Classes run about two hours, you don't need any experience, and everyone goes home with a finished canvas. The company is a national franchise, and the Farragut studio is locally owned.</p><p class=\"tip\"><strong>Good to know</strong>It's BYOB. Bring wine, beer or other drinks and snacks, but no hard liquor. The studio opens only for scheduled classes, so reserve a seat online.</p><p class=\"meta\">10939 Kingston Pike, Farragut · <a href=\"https://www.paintingwithatwist.com/studio/knoxville/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
+        },
+        "location": {
+          "lat": 35.891488,
+          "lon": -84.146907,
+          "zoom": 15,
+          "line": true
+        },
+        "media": {
+          "url": "images/painting-with-a-twist.jpg",
+          "caption": "Finished canvases from a Painting with a Twist class.",
+          "credit": "Photo: Painting with a Twist"
+        }
+      },
+      {
+        "date": "Stop 2 of 15 · West Knox County",
         "text": {
           "headline": "Historic Cherokee Caverns",
           "text": "<p>A farmer named Robert Crudgington found this cave in 1854 after he noticed fog seeping out between the rocks on his land. Over the next century it went by Caveman's Palace, Caverns of the Ridge and several other names before it settled on Cherokee Caverns.</p><p class=\"tip\"><strong>Good to know</strong>The cave mostly opens for special events, such as underground movie nights and a holiday lights tour, so check the schedule before you drive out.</p><p class=\"meta\">8524 Oak Ridge Hwy · <a href=\"https://www.historiccherokeecaverns.com/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
         },
-        "location": { "lat": 35.97982, "lon": -84.164833, "zoom": 13, "line": true },
+        "location": {
+          "lat": 35.97982,
+          "lon": -84.164833,
+          "zoom": 13,
+          "line": true
+        },
         "media": {
           "url": "images/cherokee-caverns.jpg",
           "caption": "Inside Historic Cherokee Caverns.",
@@ -37,12 +62,17 @@
         }
       },
       {
-        "date": "Stop 2 of 10 · West Knoxville",
+        "date": "Stop 3 of 15 · West Knoxville",
         "text": {
           "headline": "Liza Moz' Paint Your Own Pottery",
           "text": "<p>Pick a blank mug, plate or figurine off the shelf, paint it however you like, and the studio glazes and kiln-fires it for you. It's an easy rainy-day plan, a date idea, or a way to make a gift.</p><p class=\"tip\"><strong>Good to know</strong>Your piece goes into the kiln after you leave, so plan on a return trip to pick it up, usually about a week later.</p><p class=\"meta\">1645 Downtown West Blvd · <a href=\"https://lizamozpottery.com/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
         },
-        "location": { "lat": 35.922495, "lon": -84.052537, "zoom": 15, "line": true },
+        "location": {
+          "lat": 35.922495,
+          "lon": -84.052537,
+          "zoom": 15,
+          "line": true
+        },
         "media": {
           "url": "images/liza-moz-pottery.jpg",
           "caption": "Painted pottery at Liza Moz'.",
@@ -50,12 +80,35 @@
         }
       },
       {
-        "date": "Stop 3 of 10 · Bearden",
+        "date": "Stop 4 of 15 · Bearden",
+        "text": {
+          "headline": "Holy Land Market",
+          "text": "<p>This small Middle Eastern grocery and deli on Sutherland Avenue stocks imported goods, bulk spices and an olive bar. At the deli counter you can get falafel, shawarma, several kinds of hummus, baba ghanouj and baklava, and the menu has plenty of vegan options.</p><p class=\"tip\"><strong>Good to know</strong>Order at the counter. Hours have changed over the years, so call (865) 525-4659 before you go.</p><p class=\"meta\">3601 Sutherland Ave · <a href=\"https://www.facebook.com/HolyLandDeli\" target=\"_blank\" rel=\"noopener\">Facebook</a></p>"
+        },
+        "location": {
+          "lat": 35.947475,
+          "lon": -83.978704,
+          "zoom": 16,
+          "line": true
+        },
+        "media": {
+          "url": "images/holy-land-market.jpg",
+          "caption": "The storefront of Holy Land Market on Sutherland Avenue.",
+          "credit": "Photo via HappyCow"
+        }
+      },
+      {
+        "date": "Stop 5 of 15 · Bearden",
         "text": {
           "headline": "Ice Chalet",
           "text": "<p>Knoxville's first permanent ice rink opened in Bearden in 1962, and it still offers a place to skate even in a Tennessee July. It hosts public skating, lessons, hockey and a <em>Nutcracker on Ice</em> show that has run since 1987.</p><p class=\"tip\"><strong>Good to know</strong>Bring a jacket. The rink stays cold no matter the weather outside.</p><p class=\"meta\">100 Lebanon St, off Kingston Pike · <a href=\"https://chaleticerinks.com/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
         },
-        "location": { "lat": 35.94162, "lon": -83.980125, "zoom": 15, "line": true },
+        "location": {
+          "lat": 35.94162,
+          "lon": -83.980125,
+          "zoom": 15,
+          "line": true
+        },
         "media": {
           "url": "images/ice-chalet.jpg",
           "caption": "The rink at the Ice Chalet in Bearden.",
@@ -63,12 +116,17 @@
         }
       },
       {
-        "date": "Stop 4 of 10 · World's Fair Park",
+        "date": "Stop 6 of 15 · World's Fair Park",
         "text": {
           "headline": "The World's Largest Rubik's Cube",
           "text": "<p>The Hungarian government gave this 10-foot, 1,200-pound cube to the 1982 World's Fair, where it stood at the entrance to Hungary's pavilion in honor of the cube's Hungarian inventor, Ernő Rubik. By the mid-2000s it was rusting under an overpass near World's Fair Park. The East Tennessee Historical Society restored it in 2007, with help from UT engineering students.</p><p class=\"tip\"><strong>Good to know</strong>It's on display inside the Knoxville Convention Center, a short walk from the Sunsphere. Check that the building is open before you go.</p><p class=\"meta\">Knoxville Convention Center · 701 Henley St</p>"
         },
-        "location": { "lat": 35.961196, "lon": -83.922447, "zoom": 16, "line": true },
+        "location": {
+          "lat": 35.961196,
+          "lon": -83.922447,
+          "zoom": 16,
+          "line": true
+        },
         "media": {
           "url": "images/rubiks-cube.jpg",
           "caption": "The giant Rubik's Cube from the 1982 World's Fair.",
@@ -76,12 +134,17 @@
         }
       },
       {
-        "date": "Stop 5 of 10 · Downtown",
+        "date": "Stop 7 of 15 · Downtown",
         "text": {
           "headline": "The Phoenix Pharmacy & Fountain",
           "text": "<p>It's an old-fashioned soda fountain up front and a working pharmacy in back, inside a century-old building on Gay Street. It opened in 2016 as a re-creation of a 1930s neighborhood drugstore, and it serves handmade ice cream, sundaes, floats and sodas.</p><p class=\"tip\"><strong>Good to know</strong>It's a real pharmacy too, with pharmacists filling prescriptions behind the fountain.</p><p class=\"meta\">418 S Gay St</p>"
         },
-        "location": { "lat": 35.965839, "lon": -83.918318, "zoom": 16, "line": true },
+        "location": {
+          "lat": 35.965839,
+          "lon": -83.918318,
+          "zoom": 16,
+          "line": true
+        },
         "media": {
           "url": "images/phoenix-pharmacy.jpg",
           "caption": "The soda fountain counter at the Phoenix.",
@@ -89,12 +152,17 @@
         }
       },
       {
-        "date": "Stop 6 of 10 · North Knoxville",
+        "date": "Stop 8 of 15 · North Knoxville",
         "text": {
           "headline": "Sharp's Ridge Veterans Memorial Park",
           "text": "<p>A road runs along the top of this North Knoxville ridge to an overlook with views of the Smoky Mountains to the south, the Cumberlands to the north and a glimpse of downtown. In spring it draws migrating songbirds, and birders count it among the best places in the Knoxville area to see them.</p><p class=\"tip\"><strong>Good to know</strong>The park is open from dawn to dusk, and clear days give the best views.</p><p class=\"meta\">329 Sharp's Ridge Memorial Dr · <a href=\"https://www.knoxvilletn.gov/government/city_departments_offices/parks_and_recreation/parks/sharp_s_ridge_veterans_memorial_park\" target=\"_blank\" rel=\"noopener\">City of Knoxville</a></p>"
         },
-        "location": { "lat": 36.0018, "lon": -83.94481, "zoom": 14, "line": true },
+        "location": {
+          "lat": 36.0018,
+          "lon": -83.94481,
+          "zoom": 14,
+          "line": true
+        },
         "media": {
           "url": "images/sharps-ridge.jpg",
           "caption": "Aerial view along the crest of Sharp's Ridge.",
@@ -102,12 +170,53 @@
         }
       },
       {
-        "date": "Stop 7 of 10 · East Knoxville",
+        "date": "Stop 9 of 15 · North Knoxville",
+        "text": {
+          "headline": "Lost and Found Records",
+          "text": "<p>Old concert posters cover the walls of this independent record shop on North Broadway. Used vinyl sits alongside new pressings, and the shop also sells cassettes, CDs and some vintage stereo gear.</p><p class=\"tip\"><strong>Good to know</strong>If they don't have what you're looking for, ask about a special order. The shop also takes part in Record Store Day each spring.</p><p class=\"meta\">3710 N Broadway</p>"
+        },
+        "location": {
+          "lat": 36.005934,
+          "lon": -83.926663,
+          "zoom": 15,
+          "line": true
+        },
+        "media": {
+          "url": "images/lost-and-found-records.jpg",
+          "caption": "Bins of records and poster-covered walls inside Lost and Found.",
+          "credit": "Photo via Unearth the Voyage"
+        }
+      },
+      {
+        "date": "Stop 10 of 15 · Northeast Knoxville",
+        "text": {
+          "headline": "The Barn at Beverly (Beverly Park Par 3)",
+          "text": "<p>Knox County's nine-hole, all-par-3 course sits on a 90-acre former farm, and the old barn and silo still stand. Until a 2022 remodel it was called Beverly Park. The remodel resurfaced the greens and gave it the new name.</p><p class=\"tip\"><strong>Good to know</strong>Kids 17 and under play free every day. Nine holes cost adults $12, and the short holes make it a good place for beginners.</p><p class=\"meta\">Beverly Park Cir · <a href=\"https://golf.knoxcounty.org/the-barn-at-beverly-short-course/\" target=\"_blank\" rel=\"noopener\">Knox County Golf</a></p>"
+        },
+        "location": {
+          "lat": 36.057904,
+          "lon": -83.893109,
+          "zoom": 15,
+          "line": true
+        },
+        "media": {
+          "url": "images/barn-at-beverly.jpg",
+          "caption": "A golf ball at the cup on a Barn at Beverly green.",
+          "credit": "Photo: Knox County Golf"
+        }
+      },
+      {
+        "date": "Stop 11 of 15 · East Knoxville",
         "text": {
           "headline": "Knoxville Botanical Garden & Arboretum",
           "text": "<p>The Howell family's nurseries occupied this land for more than two centuries. It's now a free public garden of about 44 acres, with trails, gardens and more than two miles of hand-built stone walls left by the old nursery. The site was added to the National Register of Historic Places in 2022.</p><p class=\"tip\"><strong>Good to know</strong>Admission is free, and the grounds are open every day from dawn to dusk.</p><p class=\"meta\">2743 Wimpole Ave · <a href=\"https://knoxgarden.org/\" target=\"_blank\" rel=\"noopener\">Website</a></p>"
         },
-        "location": { "lat": 35.983069, "lon": -83.882441, "zoom": 15, "line": true },
+        "location": {
+          "lat": 35.983069,
+          "lon": -83.882441,
+          "zoom": 15,
+          "line": true
+        },
         "media": {
           "url": "images/botanical-garden.jpg",
           "caption": "A stone building from the old Howell Nurseries, framed by azaleas.",
@@ -115,12 +224,17 @@
         }
       },
       {
-        "date": "Stop 8 of 10 · South Knoxville",
+        "date": "Stop 12 of 15 · South Knoxville",
         "text": {
           "headline": "Ancient Lore Village",
           "text": "<p>Tucked into the hills of South Knoxville, this resort looks like a storybook: fantasy-themed hillside homes, storybook cottages and whimsical gardens. It's set up as a boutique hotel and event space.</p><p class=\"tip\"><strong>Good to know</strong>You can visit with a day pass, stay overnight or come for a ticketed event. Book ahead for all three.</p><p class=\"meta\">7107 Sevierville Pike</p>"
         },
-        "location": { "lat": 35.919803, "lon": -83.842719, "zoom": 14, "line": true },
+        "location": {
+          "lat": 35.919803,
+          "lon": -83.842719,
+          "zoom": 14,
+          "line": true
+        },
         "media": {
           "url": "images/ancient-lore-village.jpg",
           "caption": "Hillside cottages at Ancient Lore Village.",
@@ -128,12 +242,17 @@
         }
       },
       {
-        "date": "Stop 9 of 10 · Corryton",
+        "date": "Stop 13 of 15 · Corryton",
         "text": {
           "headline": "House Mountain",
           "text": "<p>At about 2,064 feet, House Mountain is the highest point in Knox County. The state protects 527 acres of it as a natural area, about 15 miles' drive from downtown. A common hike is a loop of about four miles that combines the Mountain Trail and the West Overlook Trail.</p><p class=\"tip\"><strong>Good to know</strong>The loop gains roughly 750 to 1,150 feet depending on the route, so wear sturdy shoes and bring water. Parking is limited and fills quickly on weekends.</p><p class=\"meta\">Parking on Hogskin Rd, Corryton · Open dawn to dusk · <a href=\"https://www.tn.gov/environment/natural-areas/what-we-do/sna/rv/house-mountain.html\" target=\"_blank\" rel=\"noopener\">TN State Natural Areas</a></p>"
         },
-        "location": { "lat": 36.104915, "lon": -83.762481, "zoom": 13, "line": true },
+        "location": {
+          "lat": 36.104915,
+          "lon": -83.762481,
+          "zoom": 13,
+          "line": true
+        },
         "media": {
           "url": "images/house-mountain.jpg",
           "caption": "The view from a rocky overlook on House Mountain.",
@@ -141,12 +260,35 @@
         }
       },
       {
-        "date": "Stop 10 of 10 · New Market",
+        "date": "Stop 14 of 15 · Kodak",
+        "text": {
+          "headline": "Seven Islands State Birding Park",
+          "text": "<p>This park covers more than 400 acres in a bend of the French Broad River and takes its name from a string of small islands there. The land was once the Kelly family's farm. It was preserved as a wildlife refuge in 2002 and became Tennessee's 56th state park in 2014. Birders have recorded more than 180 species, and the state named it Park of the Year in 2023.</p><p class=\"tip\"><strong>Good to know</strong>Admission is free. Bring binoculars and come early in the morning, when the birds are most active.</p><p class=\"meta\">2809 Kelly Ln, Kodak · Off I-40 exit 402 · <a href=\"https://tnstateparks.com/parks/seven-islands\" target=\"_blank\" rel=\"noopener\">TN State Parks</a></p>"
+        },
+        "location": {
+          "lat": 35.946963,
+          "lon": -83.690952,
+          "zoom": 13,
+          "line": true
+        },
+        "media": {
+          "url": "images/seven-islands.jpg",
+          "caption": "Canada geese on a downed tree in the French Broad River.",
+          "credit": "Photo: Brian Stansberry, CC BY 3.0, via Wikimedia Commons"
+        }
+      },
+      {
+        "date": "Stop 15 of 15 · New Market",
         "text": {
           "headline": "Lost Creek Flower Farm",
           "text": "<p>The last stop is east of Knoxville in New Market (Jefferson County). At this pick-your-own farm you walk the rows and cut your own bouquet.</p><p class=\"tip\"><strong>Good to know</strong>Cut flowers are seasonal, so check the farm's hours before you make the drive.</p><p class=\"meta\">1339 W Hwy 11E, New Market · <a href=\"https://visitjeffersoncountytn.com/directory/general/lost-creek-flower-farm/\" target=\"_blank\" rel=\"noopener\">Listing</a></p>"
         },
-        "location": { "lat": 36.093153, "lon": -83.576573, "zoom": 13, "line": true },
+        "location": {
+          "lat": 36.093153,
+          "lon": -83.576573,
+          "zoom": 13,
+          "line": true
+        },
         "media": {
           "url": "images/lost-creek-flower-farm.jpg",
           "caption": "Rows of cut flowers at Lost Creek Flower Farm.",
@@ -157,10 +299,19 @@
         "date": "About this tour",
         "text": {
           "headline": "Sources & Credits",
-          "text": "<p>Facts come from each place's official website, the City of Knoxville, Tennessee State Natural Areas, the Knoxville History Project, Visit Knoxville and local news coverage. Hours and events change, so always check before you go.</p><p class=\"meta\">Photos are credited on each slide. Map tiles &copy; Esri, with data from HERE, Garmin and OpenStreetMap contributors. Built with <a href=\"https://storymap.knightlab.com/\" target=\"_blank\" rel=\"noopener\">StoryMapJS</a> by Knight Lab.</p>"
+          "text": "<p>Facts come from each place's official website, the City of Knoxville, Tennessee State Natural Areas, Tennessee State Parks, Knox County Golf, the Knoxville History Project, Visit Knoxville and local news coverage. Hours and events change, so always check before you go.</p><p class=\"meta\">Photos are credited on each slide. Map tiles &copy; Esri, with data from HERE, Garmin and OpenStreetMap contributors. Built with <a href=\"https://storymap.knightlab.com/\" target=\"_blank\" rel=\"noopener\">StoryMapJS</a> by Knight Lab.</p>"
         },
-        "location": { "lat": 35.9606, "lon": -83.9207, "zoom": 10, "line": false },
-        "media": { "url": "", "caption": "", "credit": "" }
+        "location": {
+          "lat": 35.9606,
+          "lon": -83.9207,
+          "zoom": 10,
+          "line": false
+        },
+        "media": {
+          "url": "",
+          "caption": "",
+          "credit": ""
+        }
       }
     ]
   }

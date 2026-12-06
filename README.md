@@ -1,6 +1,6 @@
 # Knoxville's Hidden Gems
 
-An interactive [StoryMapJS](https://storymap.knightlab.com/) tour of 10 off-the-beaten-path places around Knoxville, Tennessee, hosted on GitHub Pages.
+An interactive [StoryMapJS](https://storymap.knightlab.com/) tour of 15 off-the-beaten-path places around Knoxville, Tennessee, hosted on GitHub Pages.
 
 **Live site:** https://juliahyman.github.io/knoxville-hidden-gems/
 
