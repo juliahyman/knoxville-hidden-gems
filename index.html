@@ -15,9 +15,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="https://cdn.knightlab.com/libs/storymapjs/latest/css/storymap.css">
-<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="theme.css?v=2">
 <script src="https://cdn.knightlab.com/libs/storymapjs/latest/js/storymap-min.js"></script>
-<script src="icons.js"></script>
+<script src="icons.js?v=2"></script>
 </head>
 <body>
 <div id="storymap-embed" role="main" aria-label="Interactive map tour of Knoxville's hidden gems"></div>
@@ -48,6 +48,18 @@
       }
     });
   }
+
+  // Instagram embeds report their full height; match it so reels are never cut off.
+  window.addEventListener('message', function (e) {
+    if (e.origin !== 'https://www.instagram.com') return;
+    var msg;
+    try { msg = typeof e.data === 'string' ? JSON.parse(e.data) : e.data; } catch (err) { return; }
+    var height = msg && msg.type === 'MEASURE' && msg.details && Number(msg.details.height);
+    if (!(height > 0)) return;
+    document.querySelectorAll('.reel iframe').forEach(function (f) {
+      if (f.contentWindow === e.source) f.style.height = height + 'px';
+    });
+  });
 
   fetch('storymap.json', { cache: 'no-cache' })
     .then(function (r) { return r.json(); })
