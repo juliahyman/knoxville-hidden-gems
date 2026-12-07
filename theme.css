@@ -279,5 +279,5 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
 .knox-far .knox-landmark { display: none !important; }
 @media (max-width: 600px) {
   .knox-skyline, .knox-checker { width: 100%; -webkit-mask-image: none; mask-image: none; }
-  .knox-skyline { height: 56px; }
+  .knox-skyline { height: 50px; bottom: 34px; }  /* sits above the map credits */
 }
