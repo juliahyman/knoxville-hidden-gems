@@ -191,7 +191,7 @@
         "date": "Stop 10 of 15 · Northeast Knoxville",
         "text": {
           "headline": "The Barn at Beverly (Beverly Park Par 3)",
-          "text": "<p>Knox County's nine-hole, all-par-3 course sits on a 90-acre former farm, and the old barn and silo still stand. Until a 2022 remodel it was called Beverly Park. The remodel resurfaced the greens and gave it the new name.</p><p class=\"tip\"><strong>Good to know</strong>Kids 17 and under play free every day. Nine holes cost adults $12, and the short holes make it a good place for beginners.</p><p class=\"meta\">Beverly Park Cir · <a href=\"https://golf.knoxcounty.org/the-barn-at-beverly-short-course/\" target=\"_blank\" rel=\"noopener\">Knox County Golf</a></p>"
+          "text": "<p>Knox County's nine-hole, all-par-3 course sits on a 90-acre former farm, and the old barn and silo still stand. Until a 2022 remodel it was called Beverly Park. The remodel resurfaced the greens and gave it the new name.</p><p class=\"tip\"><strong>Good to know</strong>Kids 17 and under play free every day. Nine holes cost adults $12, and the short holes make it a good place for beginners.</p><div class=\"short\"><iframe src=\"https://www.youtube.com/embed/5mYY-4O5Fdo?enablejsapi=1&amp;playsinline=1&amp;rel=0\" title=\"YouTube Short: 4-year-old makes hole-in-one\" loading=\"lazy\" allow=\"encrypted-media; picture-in-picture; fullscreen\" referrerpolicy=\"strict-origin-when-cross-origin\" allowfullscreen></iframe></div><p class=\"meta\">Video: “4-year-old makes hole-in-one,” from <a href=\"https://www.youtube.com/shorts/5mYY-4O5Fdo\" target=\"_blank\" rel=\"noopener\">ABC7 on YouTube</a></p><p class=\"meta\">Beverly Park Cir · <a href=\"https://golf.knoxcounty.org/the-barn-at-beverly-short-course/\" target=\"_blank\" rel=\"noopener\">Knox County Golf</a></p>"
         },
         "location": {
           "lat": 36.057904,
@@ -200,9 +200,10 @@
           "line": true
         },
         "media": {
-          "url": "images/barn-at-beverly.jpg",
-          "caption": "A golf ball at the cup on a Barn at Beverly green.",
-          "credit": "Photo: Knox County Golf"
+          "url": "https://www.youtube.com/watch?v=7NVzYWS5kPk",
+          "caption": "A drone tour of the course.",
+          "credit": "Video: <a href=\"https://www.youtube.com/@HoselRocketMedia\" target=\"_blank\" rel=\"noopener\">Hosel Rocket Media</a> on YouTube",
+          "autoplay": true
         }
       },
       {

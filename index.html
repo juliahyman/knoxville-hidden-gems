@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="https://cdn.knightlab.com/libs/storymapjs/latest/css/storymap.css">
-<link rel="stylesheet" href="theme.css?v=2">
+<link rel="stylesheet" href="theme.css?v=3">
 <script src="https://cdn.knightlab.com/libs/storymapjs/latest/js/storymap-min.js"></script>
 <script src="icons.js?v=2"></script>
 </head>
@@ -61,6 +61,30 @@
     });
   });
 
+  // Play a slide's YouTube video when the slide opens, if its media has "autoplay": true in
+  // storymap.json. It starts muted because browsers block autoplay with sound. StoryMapJS
+  // pauses that video when you leave the slide; this also pauses Shorts in the slide's text.
+  function autoplayVideos(slides) {
+    var last = -1, started = false;
+    setInterval(function () {
+      var i = storymap.current_slide;
+      if (i !== last) {
+        last = i;
+        started = false;
+        document.querySelectorAll('.short iframe').forEach(function (f) {
+          f.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":[]}', 'https://www.youtube.com');
+        });
+      }
+      if (started || !slides[i] || !slides[i].media || !slides[i].media.autoplay) return;
+      var slide = storymap._storyslider && storymap._storyslider._slides[i];
+      var media = slide && slide._media;
+      if (!media || !media.youtube_loaded) return;
+      media.player.mute();
+      media.player.playVideo();
+      started = true;
+    }, 300);
+  }
+
   fetch('storymap.json', { cache: 'no-cache' })
     .then(function (r) { return r.json(); })
     .then(function (data) {
@@ -75,6 +99,7 @@
       new MutationObserver(function () { numberMarkers(slides); })
         .observe(pane, { childList: true, subtree: true });
       numberMarkers(slides);
+      autoplayVideos(slides);
       window.addEventListener('resize', function () { storymap.updateDisplay(); });
     })
     .catch(function (err) {
