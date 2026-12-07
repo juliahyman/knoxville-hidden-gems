@@ -63,7 +63,7 @@
 
   // Play a slide's YouTube video when the slide opens, if its media has "autoplay": true in
   // storymap.json. It starts muted because browsers block autoplay with sound. StoryMapJS
-  // pauses that video when you leave the slide; this also pauses Shorts in the slide's text.
+  // pauses that video when you leave the slide; this also stops vertical videos in the slide's text.
   function autoplayVideos(slides) {
     var last = -1, started = false;
     setInterval(function () {
@@ -75,7 +75,7 @@
         last = i;
         started = false;
         document.querySelectorAll('.short iframe').forEach(function (f) {
-          f.contentWindow.postMessage('{"event":"command","func":"pauseVideo","args":[]}', 'https://www.youtube.com');
+          f.replaceWith(f.cloneNode());  // reload it, which stops playback
         });
       }
       if (started || !slides[i] || !slides[i].media || !slides[i].media.autoplay) return;
