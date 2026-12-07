@@ -44,6 +44,53 @@
     '<path d="M610 100h190v4H610z" fill="#E8E2D6"/><path d="M612 118a21 15 0 0 1 42 0M658 118a21 15 0 0 1 42 0M704 118a21 15 0 0 1 42 0M750 118a21 15 0 0 1 42 0" fill="none" stroke="#E8E2D6" stroke-width="3.500"/>' +
     '</svg>';
 
+  // A zoom slider on the map, shown only on the first slide.
+  function addZoomSlider(storymap, map, box) {
+    var DOWNTOWN = [35.9626, -83.9207];
+    var el = document.createElement('div');
+    el.className = 'knox-zoom';
+    el.innerHTML = '<button type="button" aria-label="Zoom out">&minus;</button>' +
+      '<input type="range" min="8" max="16" step="1" aria-label="Zoom the map in and out">' +
+      '<button type="button" aria-label="Zoom in">+</button>';
+    box.appendChild(el);
+    var range = el.querySelector('input'), buttons = el.querySelectorAll('button');
+
+    // Keep the map from dragging, and the tour from changing slides, while the slider is in use.
+    ['mousedown', 'touchstart', 'touchmove', 'pointerdown', 'click', 'dblclick', 'wheel', 'keydown', 'keyup'].forEach(function (name) {
+      el.addEventListener(name, function (e) { e.stopPropagation(); });
+    });
+
+    // Zoom around downtown while it's in view; otherwise around the middle of the visible map.
+    function zoomTo(z) {
+      z = Math.max(+range.min, Math.min(+range.max, z));
+      range.value = z;
+      if (z === map.getZoom()) return;
+      var size = map.getSize();
+      var wide = window.innerWidth > 600;
+      var visible = wide ? size.x / 2 : size.x;
+      var p = map.latLngToContainerPoint(DOWNTOWN);
+      var inView = p.x > 0 && p.x < visible && p.y > 0 && p.y < size.y;
+      map.setZoomAround(inView ? p : map.getSize().divideBy(2).subtract([wide ? size.x / 4 : 0, 0]), z);
+    }
+    range.addEventListener('input', function () { zoomTo(+range.value); });
+    buttons[0].addEventListener('click', function () { zoomTo(+range.value - 1); });
+    buttons[1].addEventListener('click', function () { zoomTo(+range.value + 1); });
+
+    var dragging = false;
+    range.addEventListener('pointerdown', function () { dragging = true; });
+    window.addEventListener('pointerup', function () { if (dragging) { dragging = false; zoomTo(+range.value); } });
+    map.on('zoomend', function () {
+      if (dragging) { zoomTo(+range.value); } else { range.value = map.getZoom(); }
+    });
+    range.value = map.getZoom();
+
+    setInterval(function () {
+      var first = storymap._storyslider.current_slide === 0;
+      el.style.display = first ? '' : 'none';
+      box.classList.toggle('knox-first', first);
+    }, 200);
+  }
+
   window.addKnoxvilleTheme = function (storymap) {
     var tries = 0;
     var timer = setInterval(function () {
@@ -73,6 +120,7 @@
       function setZoom() { box.classList.toggle('knox-far', map.getZoom() < 13); }
       map.on('zoomend', setZoom);
       setZoom();
+      addZoomSlider(storymap, map, box);
     }, 250);
   };
 })();

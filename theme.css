@@ -281,3 +281,18 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
   .knox-skyline, .knox-checker { width: 100%; -webkit-mask-image: none; mask-image: none; }
   .knox-skyline { height: 50px; bottom: 34px; }  /* sits above the map credits */
 }
+
+/* Zoom slider on the first slide */
+.knox-zoom {
+  position: absolute; left: 16px; bottom: 136px; z-index: 20; display: flex; align-items: center; gap: 6px;
+  padding: 4px 8px; background: rgba(255, 255, 255, 0.96); border: 1px solid var(--line); border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(16, 24, 40, 0.18);
+}
+.knox-zoom input { width: 150px; margin: 0; accent-color: #FF8200; cursor: pointer; touch-action: none; }
+.knox-zoom button {
+  width: 30px; height: 30px; padding: 0; border: 0; border-radius: 50%; background: none;
+  font: 600 20px/1 var(--sans); color: var(--ink); cursor: pointer;
+}
+.knox-zoom button:hover { background: #FF8200; color: #fff; }
+.knox-first .leaflet-control-minimap { display: none !important; }
+@media (max-width: 600px) { .knox-zoom { top: 40px; bottom: auto; left: 10px; padding: 1px 6px; } .knox-zoom input { width: 120px; } }
