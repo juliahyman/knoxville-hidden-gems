@@ -87,8 +87,6 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
 }
 #storymap-embed .vco-text-content a:hover { border-bottom-color: var(--accent); }
 
-/* Cost, hours and visit length at the top of each stop */
-#storymap-embed .vco-text-content p.facts { font-size: 13.5px !important; font-weight: 500; line-height: 1.5 !important; color: var(--ink) !important; }
 #storymap-embed .vco-text-content li { font-family: var(--sans); font-size: 15px; line-height: 1.5; color: var(--body); margin-bottom: 6px; }
 
 /* Revision date at the bottom of each slide */
