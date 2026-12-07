@@ -97,6 +97,9 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
    loads; 620px is the starting height. Narrow enough that the video fits on a laptop screen. */
 #storymap-embed .reel { max-width: 330px; margin: 20px auto 10px; }
 #storymap-embed .reel iframe { display: block; width: 100%; height: 620px; border: 0; border-radius: 10px; }
+/* Extra photos inside a slide's text */
+#storymap-embed .photo { margin: 20px 0 10px; }
+#storymap-embed .photo img { display: block; width: 100%; height: auto; border-radius: 10px; }
 /* YouTube Shorts inside a slide's text */
 #storymap-embed .short { max-width: 270px; margin: 20px auto 10px; }
 #storymap-embed .short iframe { display: block; width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 10px; }
