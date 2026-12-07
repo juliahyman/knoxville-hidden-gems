@@ -14,7 +14,7 @@ An interactive [StoryMapJS](https://storymap.knightlab.com/) tour of 15 off-the-
 
 ## Editing
 
-Edit `storymap.json` directly, commit, and push. GitHub Pages redeploys in about a minute. Link to a specific stop with `?start_at_slide=N` (0 is the title slide).
+Edit `storymap.json` directly, update the "Last revised" date at the end of that stop's text (and the site date on the last slide), commit, and push. GitHub Pages redeploys in about a minute. Link to a specific stop with `?start_at_slide=N` (0 is the title slide).
 
 ## Credits
 
