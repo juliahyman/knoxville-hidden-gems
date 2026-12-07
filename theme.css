@@ -296,3 +296,7 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
 .knox-zoom button:hover { background: #FF8200; color: #fff; }
 .knox-first .leaflet-control-minimap { display: none !important; }
 @media (max-width: 600px) { .knox-zoom { top: 40px; bottom: auto; left: 10px; padding: 1px 6px; } .knox-zoom input { width: 120px; } }
+
+/* While the map loads, StoryMapJS shows old tiles stretched into a blur; show plain cream instead */
+#storymap-embed .leaflet-image-layer { display: none !important; }
+#storymap-embed .vco-map-display { background-color: #F3EFD9 !important; }
