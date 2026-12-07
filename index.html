@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="https://cdn.knightlab.com/libs/storymapjs/latest/css/storymap.css">
-<link rel="stylesheet" href="theme.css?v=4">
+<link rel="stylesheet" href="theme.css?v=5">
 <script src="https://cdn.knightlab.com/libs/storymapjs/latest/js/storymap-min.js"></script>
 <script src="icons.js?v=2"></script>
 </head>
@@ -88,6 +88,31 @@
     }, 300);
   }
 
+  // <div class="video" data-youtube="ID"> in a slide's text becomes a YouTube video that plays
+  // (muted, so browsers allow it) when scrolled into view and pauses when out of view.
+  var videoObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      var box = entry.target;
+      var frame = box.querySelector('iframe');
+      if (frame) {
+        var func = entry.isIntersecting ? 'playVideo' : 'pauseVideo';
+        frame.contentWindow.postMessage('{"event":"command","func":"' + func + '","args":[]}', 'https://www.youtube.com');
+      } else if (entry.isIntersecting) {
+        frame = document.createElement('iframe');
+        frame.title = box.getAttribute('data-title') || 'YouTube video';
+        frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+        frame.referrerPolicy = 'strict-origin-when-cross-origin';
+        frame.allowFullscreen = true;
+        frame.src = 'https://www.youtube.com/embed/' + encodeURIComponent(box.getAttribute('data-youtube')) +
+          '?autoplay=1&mute=1&playsinline=1&rel=0&enablejsapi=1';
+        box.appendChild(frame);
+      }
+    });
+  }, { threshold: 0.4 });
+  function watchVideos() {
+    document.querySelectorAll('.video[data-youtube]').forEach(function (box) { videoObserver.observe(box); });
+  }
+
   fetch('storymap.json', { cache: 'no-cache' })
     .then(function (r) { return r.json(); })
     .then(function (data) {
@@ -99,10 +124,11 @@
       });
       var slides = data.storymap.slides;
       var pane = document.getElementById('storymap-embed');
-      new MutationObserver(function () { numberMarkers(slides); })
+      new MutationObserver(function () { numberMarkers(slides); watchVideos(); })
         .observe(pane, { childList: true, subtree: true });
       numberMarkers(slides);
       autoplayVideos(slides);
+      watchVideos();
       window.addEventListener('resize', function () { storymap.updateDisplay(); });
     })
     .catch(function (err) {

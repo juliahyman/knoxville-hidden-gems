@@ -100,6 +100,9 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
 /* Extra photos inside a slide's text */
 #storymap-embed .photo { margin: 20px 0 10px; }
 #storymap-embed .photo img { display: block; width: 100%; height: auto; border-radius: 10px; }
+/* Widescreen YouTube videos inside a slide's text (index.html fills these in) */
+#storymap-embed .video { aspect-ratio: 16 / 9; margin: 20px 0 10px; border-radius: 10px; overflow: hidden; background: #000; }
+#storymap-embed .video iframe { display: block; width: 100%; height: 100%; border: 0; }
 /* YouTube Shorts inside a slide's text */
 #storymap-embed .short { max-width: 270px; margin: 20px auto 10px; }
 #storymap-embed .short iframe { display: block; width: 100%; aspect-ratio: 9 / 16; border: 0; border-radius: 10px; }
