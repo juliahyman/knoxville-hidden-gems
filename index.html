@@ -67,7 +67,10 @@
   function autoplayVideos(slides) {
     var last = -1, started = false;
     setInterval(function () {
-      var i = storymap.current_slide;
+      // storymap.current_slide stays 0 after opening a ?start_at_slide link, so ask the slider.
+      var slider = storymap._storyslider;
+      if (!slider) return;
+      var i = slider.current_slide;
       if (i !== last) {
         last = i;
         started = false;
@@ -76,7 +79,7 @@
         });
       }
       if (started || !slides[i] || !slides[i].media || !slides[i].media.autoplay) return;
-      var slide = storymap._storyslider && storymap._storyslider._slides[i];
+      var slide = slider._slides[i];
       var media = slide && slide._media;
       if (!media || !media.youtube_loaded) return;
       media.player.mute();
