@@ -12,6 +12,7 @@ An interactive [StoryMapJS](https://storymap.knightlab.com/) tour of 15 off-the-
 - `patterns.js` draws the background pattern behind each slide's text, keyed by slide number.
 - `jump.js` adds the "Jump to a stop" menu, grouped by each stop's `category` in `storymap.json`.
 - `share.js` adds the "Share" button on each stop.
+- `access.js` adds screen-reader and keyboard support.
 - `knoxville.js` adds the Knoxville map theme: the Smokies and Sunsphere skyline, the orange checkerboard and the illustrated landmarks.
 - `storymap.json` holds the story: one slide per place, with text, location, zoom and photo.
 - `images/` holds the photos from the original story, resized to 1200x800 (3:2) so every slide lays out the same way.

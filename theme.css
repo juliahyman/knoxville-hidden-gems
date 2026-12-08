@@ -383,3 +383,5 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
 /* Keep captions and credits from running off the right edge */
 #storymap-embed.vco-mobile .vco-caption, #storymap-embed.vco-mobile .vco-credit { max-width: 100%; box-sizing: border-box; padding-right: 12px !important; }
 #storymap-embed .leaflet-control-minimap { position: relative; top: 14px; }  /* clear of the top buttons */
+#storymap-embed [role="button"]:focus-visible { outline: 3px solid #1c2430; outline-offset: 2px; }
+#storymap-embed [class*="vco-slidenav-"]:focus-visible .vco-slidenav-icon:before { outline: 3px solid #1c2430; outline-offset: 2px; }
