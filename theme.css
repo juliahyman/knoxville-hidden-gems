@@ -261,7 +261,7 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
 #storymap-embed .vco-mapmarker-icon[title="Sources & Credits"] { display: none !important; }
 .knox-skyline, .knox-checker { position: absolute; left: 0; pointer-events: none; z-index: 5; }
 .knox-skyline {
-  bottom: 0; width: 50%; height: 120px;
+  bottom: 0; width: 50%; aspect-ratio: 10;
   -webkit-mask-image: linear-gradient(to right, #000 82%, transparent); mask-image: linear-gradient(to right, #000 82%, transparent);
 }
 .knox-skyline svg { display: block; width: 100%; height: 100%; }
@@ -279,12 +279,12 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
 .knox-far .knox-landmark { display: none !important; }
 @media (max-width: 600px) {
   .knox-skyline, .knox-checker { width: 100%; -webkit-mask-image: none; mask-image: none; }
-  .knox-skyline { height: 50px; bottom: 34px; }  /* sits above the map credits */
+  .knox-skyline { bottom: 34px; }  /* sits above the map credits */
 }
 
 /* Zoom slider on the first slide */
 .knox-zoom {
-  position: absolute; left: 16px; bottom: 136px; z-index: 20; display: flex; align-items: center; gap: 6px;
+  position: absolute; left: 16px; bottom: calc(5vw + 24px); z-index: 20; display: flex; align-items: center; gap: 6px;
   padding: 4px 8px; background: rgba(255, 255, 255, 0.96); border: 1px solid var(--line); border-radius: 999px;
   box-shadow: 0 2px 8px rgba(16, 24, 40, 0.18);
 }
@@ -300,3 +300,32 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
 /* While the map loads, StoryMapJS shows old tiles stretched into a blur; show plain cream instead */
 #storymap-embed .leaflet-image-layer { display: none !important; }
 #storymap-embed .vco-map-display { background-color: #F3EFD9 !important; }
+
+/* ---------- Jump to a stop (see jump.js) ---------- */
+#storymap-embed { position: relative; }
+.jump { position: absolute; top: 12px; left: 290px; z-index: 1000; font-family: var(--sans); }
+.jump button { font-family: inherit; cursor: pointer; }
+.jump-toggle {
+  padding: 3px 12px; border: 0; border-radius: 999px; background: #FF8200; color: var(--ink);
+  font-size: 12.5px; font-weight: 600; line-height: 1.4; box-shadow: 0 1px 3px rgba(16, 24, 40, 0.2);
+}
+.jump-toggle:hover, .jump-toggle[aria-expanded="true"] { background: var(--ink); color: #fff; }
+.jump-panel {
+  position: absolute; top: 32px; left: 0; width: 320px; max-height: calc(100vh - 80px); overflow: hidden auto; box-sizing: border-box;
+  padding: 10px; background: #fff; border-radius: 14px; box-shadow: 0 8px 30px rgba(16, 24, 40, 0.28);
+}
+.jump-panel p { margin: 12px 8px 4px; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+.jump-panel p:first-child { margin-top: 4px; }
+.jump-item {
+  display: flex; align-items: center; gap: 10px; width: 100%; box-sizing: border-box; padding: 6px 8px; border: 0; border-radius: 8px;
+  background: none; color: var(--ink); font-size: 14px; line-height: 1.3; text-align: left;
+}
+.jump-item:hover, .jump-item:focus-visible { background: var(--accent-soft); }
+.jump-item[aria-current] { background: #FFE6CC; font-weight: 600; }
+.jump-icon { flex: none; display: flex; align-items: center; justify-content: center; width: 26px; height: 26px; border-radius: 50%; }
+.jump-icon svg { width: 16px; height: 16px; }
+@media (max-width: 600px) {
+  .jump { left: auto; right: 10px; }
+  .jump-toggle { padding: 3px 9px; font-size: 11.5px; }
+  .jump-panel { left: auto; right: 0; width: calc(100vw - 20px); }
+}

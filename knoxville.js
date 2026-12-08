@@ -33,13 +33,13 @@
 
   // Back ridge, middle ridge, front ridge, then downtown, the Sunsphere, the Henley Bridge and the river.
   var SKYLINE =
-    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 130" preserveAspectRatio="xMidYMax slice" aria-hidden="true">' +
-    '<path d="M0 62C50 44 80 52 130 34s90 18 140 4 100-30 150-10 80 20 130 0 100-8 140 10 80 4 110 12v88H0z" fill="#A9BACB" opacity=".94"/>' +
+    '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 50 800 80" aria-hidden="true">' +
+    '<g transform="translate(0 48) scale(1 .63)"><path d="M0 62C50 44 80 52 130 34s90 18 140 4 100-30 150-10 80 20 130 0 100-8 140 10 80 4 110 12v88H0z" fill="#A9BACB" opacity=".94"/>' +
     '<path d="M0 78c60-20 100-4 150-18s90 14 150 2 110-18 170 0 100-12 160-4 110 12 170 4v68H0z" fill="#7F96AB"/>' +
-    '<path d="M0 98c70-18 130 0 200-10s130 6 210-2 140-10 210 2 120 0 180-4v46H0z" fill="#566E84"/>' +
-    '<path d="M330 112V84h22v28zM356 112V70h26v42zM386 112V90h18v22zM408 112V62h24v50zM436 112V78h30v34zM470 112V92h20v20zM548 112V88h22v24zM574 112V96h26v16z" fill="#34424F"/>' +
-    '<path d="M361 76h16M361 82h16M361 88h16M413 70h14M413 77h14M413 84h14M441 85h20M441 92h20" stroke="#FFC46B" stroke-width="1.6" stroke-dasharray="2.500 3"/>' +
-    '<g transform="translate(494 28) scale(1.080)">' + SUNSPHERE + '</g>' +
+    '<path d="M0 98c70-18 130 0 200-10s130 6 210-2 140-10 210 2 120 0 180-4v46H0z" fill="#566E84"/></g>' +
+    '<g transform="translate(0 28) scale(1 .75)"><path d="M330 112V84h22v28zM356 112V70h26v42zM386 112V90h18v22zM408 112V62h24v50zM436 112V78h30v34zM470 112V92h20v20zM548 112V88h22v24zM574 112V96h26v16z" fill="#34424F"/>' +
+    '<path d="M361 76h16M361 82h16M361 88h16M413 70h14M413 77h14M413 84h14M441 85h20M441 92h20" stroke="#FFC46B" stroke-width="1.6" stroke-dasharray="2.500 3"/></g>' +
+    '<g transform="translate(499 51) scale(.77)">' + SUNSPHERE + '</g>' +
     '<rect y="110" width="800" height="20" fill="#3F7CAC"/><path d="M0 117q10-4 20 0t20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0 20 0" fill="none" stroke="#8FBEDF" stroke-width="1.200"/>' +
     '<path d="M610 100h190v4H610z" fill="#E8E2D6"/><path d="M612 118a21 15 0 0 1 42 0M658 118a21 15 0 0 1 42 0M704 118a21 15 0 0 1 42 0M750 118a21 15 0 0 1 42 0" fill="none" stroke="#E8E2D6" stroke-width="3.500"/>' +
     '</svg>';

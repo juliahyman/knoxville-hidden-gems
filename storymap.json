@@ -26,6 +26,7 @@
         }
       },
       {
+        "category": "History & Oddities",
         "date": "Stop 1 of 15 · West Knox County",
         "text": {
           "headline": "Historic Cherokee Caverns",
@@ -44,6 +45,7 @@
         }
       },
       {
+        "category": "Family Fun",
         "date": "Stop 2 of 15 · West Knoxville",
         "text": {
           "headline": "Liza Moz' Paint Your Own Pottery",
@@ -62,6 +64,7 @@
         }
       },
       {
+        "category": "Food & Treats",
         "date": "Stop 3 of 15 · Bearden",
         "text": {
           "headline": "Holy Land Market",
@@ -80,6 +83,7 @@
         }
       },
       {
+        "category": "Family Fun",
         "date": "Stop 4 of 15 · Bearden",
         "text": {
           "headline": "Ice Chalet",
@@ -98,6 +102,7 @@
         }
       },
       {
+        "category": "History & Oddities",
         "date": "Stop 5 of 15 · World's Fair Park",
         "text": {
           "headline": "The World's Largest Rubik's Cube",
@@ -116,6 +121,7 @@
         }
       },
       {
+        "category": "Food & Treats",
         "date": "Stop 6 of 15 · Downtown",
         "text": {
           "headline": "The Phoenix Pharmacy & Fountain",
@@ -134,6 +140,7 @@
         }
       },
       {
+        "category": "Outdoors",
         "date": "Stop 7 of 15 · North Knoxville",
         "text": {
           "headline": "Sharp's Ridge Veterans Memorial Park",
@@ -152,6 +159,7 @@
         }
       },
       {
+        "category": "Books & Music",
         "date": "Stop 8 of 15 · North Knoxville",
         "text": {
           "headline": "Lost and Found Records",
@@ -170,6 +178,7 @@
         }
       },
       {
+        "category": "Books & Music",
         "date": "Stop 9 of 15 · Fountain City",
         "text": {
           "headline": "Fable Hollow",
@@ -188,6 +197,7 @@
         }
       },
       {
+        "category": "Family Fun",
         "date": "Stop 10 of 15 · Northeast Knoxville",
         "text": {
           "headline": "The Barn at Beverly (Beverly Park Par 3)",
@@ -207,6 +217,7 @@
         }
       },
       {
+        "category": "Outdoors",
         "date": "Stop 11 of 15 · East Knoxville",
         "text": {
           "headline": "Knoxville Botanical Garden & Arboretum",
@@ -225,6 +236,7 @@
         }
       },
       {
+        "category": "History & Oddities",
         "date": "Stop 12 of 15 · South Knoxville",
         "text": {
           "headline": "Ancient Lore Village",
@@ -243,6 +255,7 @@
         }
       },
       {
+        "category": "Outdoors",
         "date": "Stop 13 of 15 · Corryton",
         "text": {
           "headline": "House Mountain",
@@ -261,6 +274,7 @@
         }
       },
       {
+        "category": "Outdoors",
         "date": "Stop 14 of 15 · Kodak",
         "text": {
           "headline": "Seven Islands State Birding Park",
@@ -279,6 +293,7 @@
         }
       },
       {
+        "category": "Outdoors",
         "date": "Stop 15 of 15 · New Market",
         "text": {
           "headline": "Lost Creek Flower Farm",
