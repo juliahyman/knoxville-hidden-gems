@@ -329,3 +329,22 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
   .jump-toggle { padding: 3px 9px; font-size: 11.5px; }
   .jump-panel { left: auto; right: 0; width: calc(100vw - 20px); }
 }
+
+/* ---------- Background pattern for each slide (see patterns.js) ---------- */
+#storymap-embed { --slide-bg: #fff6ec; --muted: #505965; }
+#storymap-embed .vco-slider-background {
+  background: var(--slide-pattern, none) 0 0 / 130px 130px var(--slide-bg) !important;
+  transition: background-color 0.4s ease;
+}
+#storymap-embed.vco-layout-landscape .vco-slider-background {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 17%); mask-image: linear-gradient(to right, transparent, #000 17%);
+}
+/* A soft panel keeps the words readable on top of the pattern */
+#storymap-embed .vco-text-content-container {
+  background: color-mix(in srgb, var(--slide-bg) 76%, transparent);
+  border-radius: 16px; margin: 0 -18px; padding: 14px 18px;
+}
+#storymap-embed .vco-caption, #storymap-embed .vco-credit {
+  text-shadow: 0 0 3px var(--slide-bg), 0 0 3px var(--slide-bg), 0 0 4px var(--slide-bg), 0 0 6px var(--slide-bg), 0 0 8px var(--slide-bg);
+}
+#storymap-embed .vco-credit { color: #454d58 !important; }
