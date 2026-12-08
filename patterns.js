@@ -75,7 +75,7 @@
   var SLIDES = [
     ['#E06F00', 'sunsphere', 'dogwood', 'mountain', 'checker'],     // Title: Knoxville
     ['#6B4F3A', 'stalactite', 'bat', 'stalagmite', 'drop'],         // Cherokee Caverns
-    ['#7B2CBF', 'vase', 'splat', 'mug', 'brush', 0.28],             // Liza Moz' Pottery
+    ['#7B2CBF', 'vase', 'splat', 'mug', 'brush', 0.15],             // Liza Moz' Pottery
     ['#6F7A1F', 'star8', 'olive', 'star8', 'olive'],                // Holy Land Market
     ['#2E8BC0', 'snow', 'flake', 'skate', 'snow'],                  // Ice Chalet
     ['#1C2430', 'cubeA', 'cubeB', 'cubeB', 'cubeA'],                // Rubik's Cube
