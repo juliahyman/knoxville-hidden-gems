@@ -71,11 +71,11 @@
     compass: ring(0, 0, 22) + solid('M0 -17L5 0L0 17L-5 0Z') + line('M-18 0H-13M18 0H13')
   };
 
-  // [color, four drawings per tile]
+  // [color, four drawings per tile, optional background strength (0.15 if left out)]
   var SLIDES = [
     ['#E06F00', 'sunsphere', 'dogwood', 'mountain', 'checker'],     // Title: Knoxville
     ['#6B4F3A', 'stalactite', 'bat', 'stalagmite', 'drop'],         // Cherokee Caverns
-    ['#D9622B', 'vase', 'splat', 'mug', 'brush'],                   // Liza Moz' Pottery
+    ['#7B2CBF', 'vase', 'splat', 'mug', 'brush', 0.28],             // Liza Moz' Pottery
     ['#6F7A1F', 'star8', 'olive', 'star8', 'olive'],                // Holy Land Market
     ['#2E8BC0', 'snow', 'flake', 'skate', 'snow'],                  // Ice Chalet
     ['#1C2430', 'cubeA', 'cubeB', 'cubeB', 'cubeA'],                // Rubik's Cube
@@ -114,7 +114,7 @@
       if (!slider || slider.current_slide === last) return;
       last = slider.current_slide;
       var s = SLIDES[last] || SLIDES[0];
-      root.style.setProperty('--slide-bg', tint(s[0], 0.15));
+      root.style.setProperty('--slide-bg', tint(s[0], s[5] || 0.15));
       root.style.setProperty('--slide-pattern', tile(s));
     }, 150);
   };
