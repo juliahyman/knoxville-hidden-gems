@@ -352,7 +352,7 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
 /* ---------- Share button on each stop (see share.js) ---------- */
 /* A zero-height row, so the button sits beside the "Stop N of 15" label */
 #storymap-embed .share-row { position: relative; height: 0; }
-#storymap-embed .vco-text-content-container:has(.share) .vco-headline-date { padding-right: 130px; }
+#storymap-embed .vco-text-content-container:has(.share) .vco-headline-date { padding-right: 100px; }
 #storymap-embed .share {
   position: absolute; bottom: -2px; right: 0; box-sizing: border-box; display: inline-flex; align-items: center; gap: 6px;
   min-height: 32px; padding: 4px 14px; border: 0; border-radius: 999px; background: #FF8200; color: var(--ink);
@@ -360,3 +360,26 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
 }
 #storymap-embed .share:hover { background: var(--ink); color: #fff; }
 #storymap-embed .share:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+
+/* ---------- Phones and tablets ---------- */
+/* StoryMapJS drops the side margins on touch screens, which put the text against the screen edge */
+#storymap-embed .vco-slide-content[style*="padding-left: 0px"] .vco-text-content-container { margin: 0; }
+.jump-panel { max-height: calc(100dvh - 80px); }  /* leaves room for a phone's address bar */
+/* Upright tablets: the map is full width, so the skyline should be too */
+#storymap-embed.vco-layout-portrait .knox-skyline, #storymap-embed.vco-layout-portrait .knox-checker { width: 100%; -webkit-mask-image: none; mask-image: none; }
+/* Sideways phones: not enough height for the skyline */
+@media (max-height: 450px) { .knox-skyline { display: none; } }
+/* StoryMapJS clips its top buttons; let them show in full, the same height as "Jump to a stop" */
+#storymap-embed .vco-menubar { display: flex; overflow: visible !important; border: 0 !important; }
+#storymap-embed .vco-menubar-button, .jump-toggle { min-height: 32px; line-height: 20px !important; box-sizing: border-box; padding-top: 5px !important; padding-bottom: 5px !important; }
+.jump { top: 14px; }
+#storymap-embed .vco-menubar { top: 14px !important; }
+.jump-panel { top: 38px; }
+@media (max-width: 600px) { .knox-zoom { top: 52px; } }
+@media (max-height: 450px) {
+  #storymap-embed.vco-mobile .jump { left: 185px; }  /* keeps the menu off the photo */
+  #storymap-embed .leaflet-control-attribution { max-width: 46vw; box-sizing: border-box; font-size: 9px !important; white-space: normal; }
+}
+/* Keep captions and credits from running off the right edge */
+#storymap-embed.vco-mobile .vco-caption, #storymap-embed.vco-mobile .vco-credit { max-width: 100%; box-sizing: border-box; padding-right: 12px !important; }
+#storymap-embed .leaflet-control-minimap { position: relative; top: 14px; }  /* clear of the top buttons */
