@@ -348,3 +348,15 @@ html, body { width: 100%; height: 100%; margin: 0; padding: 0; background: var(-
   text-shadow: 0 0 3px var(--slide-bg), 0 0 3px var(--slide-bg), 0 0 4px var(--slide-bg), 0 0 6px var(--slide-bg), 0 0 8px var(--slide-bg);
 }
 #storymap-embed .vco-credit { color: #454d58 !important; }
+
+/* ---------- Share button on each stop (see share.js) ---------- */
+/* A zero-height row, so the button sits beside the "Stop N of 15" label */
+#storymap-embed .share-row { position: relative; height: 0; }
+#storymap-embed .vco-text-content-container:has(.share) .vco-headline-date { padding-right: 130px; }
+#storymap-embed .share {
+  position: absolute; bottom: -2px; right: 0; box-sizing: border-box; display: inline-flex; align-items: center; gap: 6px;
+  min-height: 32px; padding: 4px 14px; border: 0; border-radius: 999px; background: #FF8200; color: var(--ink);
+  font: 600 13px/1.4 var(--sans); cursor: pointer; box-shadow: 0 1px 3px rgba(16, 24, 40, 0.2);
+}
+#storymap-embed .share:hover { background: var(--ink); color: #fff; }
+#storymap-embed .share:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }

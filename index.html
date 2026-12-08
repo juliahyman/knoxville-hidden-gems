@@ -18,12 +18,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="https://cdn.knightlab.com/libs/storymapjs/latest/css/storymap.css">
-<link rel="stylesheet" href="theme.css?v=13">
+<link rel="stylesheet" href="theme.css?v=14">
 <script src="https://cdn.knightlab.com/libs/storymapjs/latest/js/storymap-min.js"></script>
 <script src="icons.js?v=3"></script>
 <script src="knoxville.js?v=3"></script>
 <script src="jump.js?v=1"></script>
 <script src="patterns.js?v=3"></script>
+<script src="share.js?v=1"></script>
 </head>
 <body>
 <div id="storymap-embed" role="main" aria-label="Interactive map tour of Knoxville's hidden gems"></div>
@@ -130,9 +131,10 @@
       });
       var slides = data.storymap.slides;
       var pane = document.getElementById('storymap-embed');
-      new MutationObserver(function () { numberMarkers(slides); watchVideos(); })
+      new MutationObserver(function () { numberMarkers(slides); watchVideos(); window.addShareButtons(slides); })
         .observe(pane, { childList: true, subtree: true });
       numberMarkers(slides);
+      window.addShareButtons(slides);
       autoplayVideos(slides);
       watchVideos();
       window.addKnoxvilleTheme(storymap);
